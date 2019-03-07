@@ -1821,7 +1821,7 @@
 <details>
 <summary>Ninja Jajamaru-kun - Sakura-hime to Karyu no Himitsu</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D3F00.txt" rel="nofollow">Ninja Jajamaru-kun - Sakura-hime to Karyu no Himitsu (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D3F00.txt" rel="nofollow">Ninja Jajamaru-kun - Sakura-hime to Karyu no Himitsu (JPN)</a><br>
 
 </details>
 
@@ -2525,121 +2525,121 @@
 <details>
 <summary>Style Savvy - Trendsetters</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A9100.txt" rel="nofollow">Style Savvy - Trendsetters (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A9100.txt" rel="nofollow">Style Savvy - Trendsetters (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario 3D Land</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000053F00.txt" rel="nofollow">Super Mario 3D Land (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054100.txt" rel="nofollow">Super Mario 3D Land (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000089E00.txt" rel="nofollow">Super Mario 3D Land (TWN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054000.txt" rel="nofollow">Super Mario 3D Land (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000053F00.txt" rel="nofollow">Super Mario 3D Land (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054100.txt" rel="nofollow">Super Mario 3D Land (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000089E00.txt" rel="nofollow">Super Mario 3D Land (TWN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054000.txt" rel="nofollow">Super Mario 3D Land (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Bros. - Lost Levels</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000094E00.txt" rel="nofollow">Super Mario Bros. - Lost Levels (NES VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000094E00.txt" rel="nofollow">Super Mario Bros. - Lost Levels (NES VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Bros.</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006E500.txt" rel="nofollow">Super Mario Bros. (NES VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006E500.txt" rel="nofollow">Super Mario Bros. (NES VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Bros. 2</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A6200.txt" rel="nofollow">Super Mario Bros. 2 (NES VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A6200.txt" rel="nofollow">Super Mario Bros. 2 (NES VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Bros. 3</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006E900.txt" rel="nofollow">Super Mario Bros. 3 (NES VC) (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006E900.txt" rel="nofollow">Super Mario Bros. 3 (NES VC) (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Bros. Deluxe</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FFB00.txt" rel="nofollow">Super Mario Bros. Deluxe (GBC VC) (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FF900.txt" rel="nofollow">Super Mario Bros. Deluxe (GBC VC) (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FFB00.txt" rel="nofollow">Super Mario Bros. Deluxe (GBC VC) (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FF900.txt" rel="nofollow">Super Mario Bros. Deluxe (GBC VC) (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Land</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000040800.txt" rel="nofollow">Super Mario Land (GB VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000040800.txt" rel="nofollow">Super Mario Land (GB VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Land 2 - 6 Golden Coins</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000041A00.txt" rel="nofollow">Super Mario Land 2 - 6 Golden Coins (GB VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000041A00.txt" rel="nofollow">Super Mario Land 2 - 6 Golden Coins (GB VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Mario Maker for Nintendo 3DS</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A0500.txt" rel="nofollow">Super Mario Maker for Nintendo 3DS (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A0400.txt" rel="nofollow">Super Mario Maker for Nintendo 3DS (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A0500.txt" rel="nofollow">Super Mario Maker for Nintendo 3DS (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A0400.txt" rel="nofollow">Super Mario Maker for Nintendo 3DS (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Monkey Ball 3D</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000037000.txt" rel="nofollow">Super Monkey Ball 3D (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000037000.txt" rel="nofollow">Super Monkey Ball 3D (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Pokemon Rumble</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000066D00.txt" rel="nofollow">Super Pokemon Rumble (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000066D00.txt" rel="nofollow">Super Pokemon Rumble (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>Super Robot Taisen UX</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000078A00.txt" rel="nofollow">Super Robot Taisen UX (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000078A00.txt" rel="nofollow">Super Robot Taisen UX (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Super Smash Bros. for Nintendo 3DS</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EE000.txt" rel="nofollow">Super Smash Bros. for Nintendo 3DS (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EDF00.txt" rel="nofollow">Super Smash Bros. for Nintendo 3DS (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EE000.txt" rel="nofollow">Super Smash Bros. for Nintendo 3DS (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EDF00.txt" rel="nofollow">Super Smash Bros. for Nintendo 3DS (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Super Street Fighter IV - 3D Edition</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033C00.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030500.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000032D00.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033C00.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030500.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000032D00.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Swords & Darkness</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FB800.txt" rel="nofollow">Swords & Darkness (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000146200.txt" rel="nofollow">Swords & Darkness (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FB800.txt" rel="nofollow">Swords & Darkness (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000146200.txt" rel="nofollow">Swords & Darkness (USA)</a><br>
 
 </details>
 
@@ -2648,253 +2648,253 @@
 <details>
 <summary>Tales Of the Abyss</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005D700.txt" rel="nofollow">Tales Of the Abyss (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004A700.txt" rel="nofollow">Tales Of the Abyss (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000061300.txt" rel="nofollow">Tales Of the Abyss (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005D700.txt" rel="nofollow">Tales Of the Abyss (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004A700.txt" rel="nofollow">Tales Of the Abyss (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000061300.txt" rel="nofollow">Tales Of the Abyss (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Teddy Together</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179300.txt" rel="nofollow">Teddy Together (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179300.txt" rel="nofollow">Teddy Together (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>Teenage Mutant Ninja Turtles</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012E100.txt" rel="nofollow">Teenage Mutant Ninja Turtles (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D5B00.txt" rel="nofollow">Teenage Mutant Ninja Turtles (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012D400.txt" rel="nofollow">Teenage Mutant Ninja Turtles (USA)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7900.txt" rel="nofollow">Teenage Mutant Ninja Turtles (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012E100.txt" rel="nofollow">Teenage Mutant Ninja Turtles (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D5B00.txt" rel="nofollow">Teenage Mutant Ninja Turtles (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012D400.txt" rel="nofollow">Teenage Mutant Ninja Turtles (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7900.txt" rel="nofollow">Teenage Mutant Ninja Turtles (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Tekken 3D - Prime Edition</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007E900.txt" rel="nofollow">Tekken 3D - Prime Edition (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000080300.txt" rel="nofollow">Tekken 3D - Prime Edition (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007E900.txt" rel="nofollow">Tekken 3D - Prime Edition (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000080300.txt" rel="nofollow">Tekken 3D - Prime Edition (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Tenkai Knights - Brave Battle</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012AF00.txt" rel="nofollow">Tenkai Knights - Brave Battle (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000127D00.txt" rel="nofollow">Tenkai Knights - Brave Battle (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012AF00.txt" rel="nofollow">Tenkai Knights - Brave Battle (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000127D00.txt" rel="nofollow">Tenkai Knights - Brave Battle (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Terra Formars - Akaki Hoshi no Gekitou</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000140B00.txt" rel="nofollow">Terra Formars - Akaki Hoshi no Gekitou (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000140B00.txt" rel="nofollow">Terra Formars - Akaki Hoshi no Gekitou (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Terraria</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016A900.txt" rel="nofollow">Terraria (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016A900.txt" rel="nofollow">Terraria (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Tetris</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007E700.txt" rel="nofollow">Tetris (GB VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007E700.txt" rel="nofollow">Tetris (GB VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Tetris Ultimate</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132400.txt" rel="nofollow">Tetris Ultimate (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012EC00.txt" rel="nofollow">Tetris Ultimate (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132400.txt" rel="nofollow">Tetris Ultimate (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012EC00.txt" rel="nofollow">Tetris Ultimate (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Amazing Spider-Man 2</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011C000.txt" rel="nofollow">The Amazing Spider-Man 2 (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011C000.txt" rel="nofollow">The Amazing Spider-Man 2 (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>The Binding of Isaac - Rebirth</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000F700800.txt" rel="nofollow">The Binding of Isaac - Rebirth (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000F700800.txt" rel="nofollow">The Binding of Isaac - Rebirth (USA)</a><br>
 
 </details>
 
 <details>
 <summary>THE DENPA MEN - They Came By Wave</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A3100.txt" rel="nofollow">THE DENPA MEN - They Came By Wave (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A3100.txt" rel="nofollow">THE DENPA MEN - They Came By Wave (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch - Chronicle 2D ACT</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000148500.txt" rel="nofollow">The Legend of Dark Witch - Chronicle 2D ACT (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000148500.txt" rel="nofollow">The Legend of Dark Witch - Chronicle 2D ACT (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014EE00.txt" rel="nofollow">The Legend of Dark Witch (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014EE00.txt" rel="nofollow">The Legend of Dark Witch (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch 2</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000186600.txt" rel="nofollow">The Legend of Dark Witch 2 (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000186600.txt" rel="nofollow">The Legend of Dark Witch 2 (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch 3 - Wisdom And Lunacy</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CD600.txt" rel="nofollow">The Legend of Dark Witch 3 - Wisdom And Lunacy (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CD600.txt" rel="nofollow">The Legend of Dark Witch 3 - Wisdom And Lunacy (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Legacy</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017C800.txt" rel="nofollow">The Legend of Legacy (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000131C00.txt" rel="nofollow">The Legend of Legacy (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016DB00.txt" rel="nofollow">The Legend of Legacy (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017C800.txt" rel="nofollow">The Legend of Legacy (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000131C00.txt" rel="nofollow">The Legend of Legacy (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016DB00.txt" rel="nofollow">The Legend of Legacy (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - A Link Between Worlds</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EC400.txt" rel="nofollow">The Legend of Zelda - A Link Between Worlds (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EC300.txt" rel="nofollow">The Legend of Zelda - A Link Between Worlds (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EC400.txt" rel="nofollow">The Legend of Zelda - A Link Between Worlds (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EC300.txt" rel="nofollow">The Legend of Zelda - A Link Between Worlds (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Link's Awakening DX</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000042700.txt" rel="nofollow">The Legend of Zelda - Link's Awakening DX (GBC VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000042700.txt" rel="nofollow">The Legend of Zelda - Link's Awakening DX (GBC VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Majoras Mask 3D</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000125600.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D6E00.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000125500.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000125600.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D6E00.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000125500.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Ocarina of Time 3D</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008F900.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (CHN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033600.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033400.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008F800.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (KOR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033500.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (USA)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057300.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (DEMO) (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057400.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (DEMO) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008F900.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (CHN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033600.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033400.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008F800.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (KOR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033500.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057300.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (DEMO) (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057400.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (DEMO) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Oracle of Ages</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000058F00.txt" rel="nofollow">The Legend of Zelda - Oracle of Ages (GBC VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000058F00.txt" rel="nofollow">The Legend of Zelda - Oracle of Ages (GBC VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Oracle of Seasons</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000058C00.txt" rel="nofollow">The Legend of Zelda - Oracle of Seasons (GBC VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000058C00.txt" rel="nofollow">The Legend of Zelda - Oracle of Seasons (GBC VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Tri Force Heroes</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000177000.txt" rel="nofollow">The Legend of Zelda - Tri Force Heroes (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000176F00.txt" rel="nofollow">The Legend of Zelda - Tri Force Heroes (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000177000.txt" rel="nofollow">The Legend of Zelda - Tri Force Heroes (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000176F00.txt" rel="nofollow">The Legend of Zelda - Tri Force Heroes (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Legend of Zelda</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F200.txt" rel="nofollow">The Legend of Zelda (NES VC) (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F100.txt" rel="nofollow">The Legend of Zelda (NES VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F200.txt" rel="nofollow">The Legend of Zelda (NES VC) (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F100.txt" rel="nofollow">The Legend of Zelda (NES VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The LEGO Movie Videogame</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000105A00.txt" rel="nofollow">The LEGO Movie Videogame (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000105A00.txt" rel="nofollow">The LEGO Movie Videogame (USA)</a><br>
 
 </details>
 
 <details>
 <summary>The Oregon Trail</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004C500.txt" rel="nofollow">The Oregon Trail (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004C500.txt" rel="nofollow">The Oregon Trail (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Theatrhythm Dragon Quest</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000140000.txt" rel="nofollow">Theatrhythm Dragon Quest (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000140000.txt" rel="nofollow">Theatrhythm Dragon Quest (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Theatrhythm Final Fantasy - Curtain Call</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FCA00.txt" rel="nofollow">Theatrhythm Final Fantasy - Curtain Call (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FD500.txt" rel="nofollow">Theatrhythm Final Fantasy - Curtain Call (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FCA00.txt" rel="nofollow">Theatrhythm Final Fantasy - Curtain Call (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FD500.txt" rel="nofollow">Theatrhythm Final Fantasy - Curtain Call (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Tomodachi Collection - New Life</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008C500.txt" rel="nofollow">Tomodachi Collection - New Life (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008C500.txt" rel="nofollow">Tomodachi Collection - New Life (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Tomodachi Life</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008C400.txt" rel="nofollow">Tomodachi Life (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008C400.txt" rel="nofollow">Tomodachi Life (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>Toriko - Gourmet Monsters!</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ACA00.txt" rel="nofollow">Toriko - Gourmet Monsters! (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ACA00.txt" rel="nofollow">Toriko - Gourmet Monsters! (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Toy Stunt Bike</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012CC00.txt" rel="nofollow">Toy Stunt Bike (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012CC00.txt" rel="nofollow">Toy Stunt Bike (EUR)</a><br>
 
 </details>
 
@@ -2903,14 +2903,14 @@
 <details>
 <summary>Urban Trial Freestyle</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007F500.txt" rel="nofollow">Urban Trial Freestyle (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007F500.txt" rel="nofollow">Urban Trial Freestyle (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>Urban Trial Freestyle 2</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A4600.txt" rel="nofollow">Urban Trial Freestyle 2 (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A4600.txt" rel="nofollow">Urban Trial Freestyle 2 (EUR)</a><br>
 
 </details>
 
@@ -2919,7 +2919,7 @@
 <details>
 <summary>Viking Invasion 2 - Tower Defense</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C7800.txt" rel="nofollow">Viking Invasion 2 - Tower Defense (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C7800.txt" rel="nofollow">Viking Invasion 2 - Tower Defense (EUR)</a><br>
 
 </details>
 
@@ -2928,56 +2928,56 @@
 <details>
 <summary>Wario Land - Super Mario Land 3</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057C00.txt" rel="nofollow">Wario Land - Super Mario Land 3 (GB VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057C00.txt" rel="nofollow">Wario Land - Super Mario Land 3 (GB VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>WarioWare Gold</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1C00.txt" rel="nofollow">WarioWare Gold (GLO)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1C00.txt" rel="nofollow">WarioWare Gold (GLO)</a><br>
 
 </details>
 
 <details>
 <summary>Wild Adventures - Ultimate Deer Hunt 3D</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C1500.txt" rel="nofollow">Wild Adventures - Ultimate Deer Hunt 3D (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C1500.txt" rel="nofollow">Wild Adventures - Ultimate Deer Hunt 3D (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Wipeout - Create and Crash</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ED200.txt" rel="nofollow">Wipeout - Create and Crash (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ED200.txt" rel="nofollow">Wipeout - Create and Crash (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Wipeout 3</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009F300.txt" rel="nofollow">Wipeout 3 (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009F300.txt" rel="nofollow">Wipeout 3 (USA)</a><br>
 
 </details>
 
 <details>
 <summary>WRC - FIA World Rally Championship</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000149300.txt" rel="nofollow">WRC - FIA World Rally Championship (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000149300.txt" rel="nofollow">WRC - FIA World Rally Championship (EUR)</a><br>
 
 </details>
 
 <details>
 <summary>Wrecking Crew</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F700.txt" rel="nofollow">Wrecking Crew (NES VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F700.txt" rel="nofollow">Wrecking Crew (NES VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>WWE All Stars</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000056400.txt" rel="nofollow">WWE All Stars (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000056400.txt" rel="nofollow">WWE All Stars (EUR)</a><br>
 
 </details>
 
@@ -2986,7 +2986,7 @@
 <details>
 <summary>Xenoblade Chronicles 3D</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000F700100.txt" rel="nofollow">Xenoblade Chronicles 3D (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000F700100.txt" rel="nofollow">Xenoblade Chronicles 3D (USA)</a><br>
 
 </details>
 
@@ -2995,84 +2995,84 @@
 <details>
 <summary>Yo-Kai Watch</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000167800.txt" rel="nofollow">Yo-Kai Watch (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CF400.txt" rel="nofollow">Yo-Kai Watch (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000167700.txt" rel="nofollow">Yo-Kai Watch (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000167800.txt" rel="nofollow">Yo-Kai Watch (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CF400.txt" rel="nofollow">Yo-Kai Watch (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000167700.txt" rel="nofollow">Yo-Kai Watch (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Bony Spirits</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019B000.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AB00.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019A900.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019B000.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AB00.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019A900.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Fleshy Souls</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AC00.txt" rel="nofollow">Yo-Kai Watch 2 - Fleshy Souls (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AA00.txt" rel="nofollow">Yo-Kai Watch 2 - Fleshy Souls (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AC00.txt" rel="nofollow">Yo-Kai Watch 2 - Fleshy Souls (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AA00.txt" rel="nofollow">Yo-Kai Watch 2 - Fleshy Souls (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Ganso</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012F900.txt" rel="nofollow">Yo-Kai Watch 2 - Ganso (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012F900.txt" rel="nofollow">Yo-Kai Watch 2 - Ganso (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Honke</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012F800.txt" rel="nofollow">Yo-Kai Watch 2 - Honke (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012F800.txt" rel="nofollow">Yo-Kai Watch 2 - Honke (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-kai Watch 2 - Psychic Specters</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B2700.txt" rel="nofollow">Yo-kai Watch 2 - Psychic Specters (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B2700.txt" rel="nofollow">Yo-kai Watch 2 - Psychic Specters (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Shin'uchi</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000155100.txt" rel="nofollow">Yo-Kai Watch 2 - Shin'uchi (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000155100.txt" rel="nofollow">Yo-Kai Watch 2 - Shin'uchi (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch Busters 2 - Magnum</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C9C00.txt" rel="nofollow">Yo-Kai Watch Busters 2 - Magnum (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C9C00.txt" rel="nofollow">Yo-Kai Watch Busters 2 - Magnum (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch Busters 2 - Sword</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C9400.txt" rel="nofollow">Yo-Kai Watch Busters 2 - Sword (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C9400.txt" rel="nofollow">Yo-Kai Watch Busters 2 - Sword (JPN)</a><br>
 
 </details>
 
 <details>
 <summary>Yoshi's New Island</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000111C00.txt" rel="nofollow">Yoshi's New Island (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000083B00.txt" rel="nofollow">Yoshi's New Island (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000111B00.txt" rel="nofollow">Yoshi's New Island (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000111C00.txt" rel="nofollow">Yoshi's New Island (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000083B00.txt" rel="nofollow">Yoshi's New Island (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000111B00.txt" rel="nofollow">Yoshi's New Island (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Yu-Gi-Oh! Zexal - World Duel Carnival</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132B00.txt" rel="nofollow">Yu-Gi-Oh! Zexal - World Duel Carnival (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132B00.txt" rel="nofollow">Yu-Gi-Oh! Zexal - World Duel Carnival (EUR)</a><br>
 
 </details>
 
@@ -3081,29 +3081,29 @@
 <details>
 <summary>Zelda II - The Adventure of Link</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000070900.txt" rel="nofollow">Zelda II - The Adventure of Link (NES VC) (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000070900.txt" rel="nofollow">Zelda II - The Adventure of Link (NES VC) (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Zombie Panic in Wonderland DX</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F5600.txt" rel="nofollow">Zombie Panic in Wonderland DX (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F5600.txt" rel="nofollow">Zombie Panic in Wonderland DX (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Zombie Slayer Diox</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007FF00" rel="nofollow">Zombie Slayer Diox (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007FF00" rel="nofollow">Zombie Slayer Diox (USA)</a><br>
 
 </details>
 
 <details>
 <summary>Zoo Resort 3D</summary>
 
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004B200.txt" rel="nofollow">Zoo Resort 3D (EUR)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000039500.txt" rel="nofollow">Zoo Resort 3D (JPN)</a><br>
-* <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000044D00.txt" rel="nofollow">Zoo Resort 3D (USA)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004B200.txt" rel="nofollow">Zoo Resort 3D (EUR)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000039500.txt" rel="nofollow">Zoo Resort 3D (JPN)</a><br>
+- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000044D00.txt" rel="nofollow">Zoo Resort 3D (USA)</a><br>
 
 </details>
