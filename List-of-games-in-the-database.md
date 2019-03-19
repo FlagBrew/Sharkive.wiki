@@ -1152,6 +1152,13 @@
 </details>
 
 <details>
+<summary>Kirby’s Extra Epic Yarn</summary>
+
+- <a href="https://github.com/FlagBrew/Sharkive/blob/db/3ds/00040000001D1E00.txt" rel="nofollow">Kirby’s Extra Epic Yarn (USA)</a><br>
+
+</details>
+
+<details>
 <summary>Kirby's Dream Land</summary>
 
 - <a href="https://github.com/FlagBrew/Sharkive/blob/db/3ds/0004000000041700.txt" rel="nofollow">Kirby's Dream Land (GB VC) (USA)</a><br>
