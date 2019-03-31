@@ -1138,6 +1138,13 @@
 </details>
 
 <details>
+<summary>Kirby - Planet Robobot</summary>
+
+- <a href="https://github.com/FlagBrew/Sharkive/blob/db/3ds/0004000000183600.txt" rel="nofollow">Kirby - Planet Robobot (GLO)</a><br>
+
+</details>
+
+<details>
 <summary>Kirby - Triple Deluxe</summary>
 
 - <a href="https://github.com/FlagBrew/Sharkive/blob/db/3ds/000400000010BF00.txt" rel="nofollow">Kirby - Triple Deluxe (USA)</a><br>
@@ -1154,6 +1161,7 @@
 <details>
 <summary>Kirby’s Extra Epic Yarn</summary>
 
+- <a href="https://github.com/FlagBrew/Sharkive/blob/db/3ds/00040000001D1200.txt" rel="nofollow">Kirby’s Extra Epic Yarn (JPN)</a><br>
 - <a href="https://github.com/FlagBrew/Sharkive/blob/db/3ds/00040000001D1E00.txt" rel="nofollow">Kirby’s Extra Epic Yarn (USA)</a><br>
 
 </details>
