@@ -1162,7 +1162,6 @@
 <summary>Kirby’s Extra Epic Yarn</summary>
 
 - <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1200.txt" rel="nofollow">Kirby’s Extra Epic Yarn (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1E00.txt" rel="nofollow">Kirby’s Extra Epic Yarn (USA)</a><br>
 
 </details>
 
