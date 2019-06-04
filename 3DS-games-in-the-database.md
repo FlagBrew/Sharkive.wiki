@@ -5,94 +5,94 @@
 <details>
 <summary>3D After Burner II</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000157A00.txt" rel="nofollow">3D After Burner II (EUR)</a><br>
+- [3D After Burner II ![EUR]](../blob/master/db/0004000000157A00.txt)
 
 </details>
 
 <details>
 <summary>3D Altered Beast</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DC200.txt" rel="nofollow">3D Altered Beast (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D9D00.txt" rel="nofollow">3D Altered Beast (USA)</a><br>
+- [3D Altered Beast ![EUR]](../blob/master/db/00040000000DC200.txt)
+- [3D Altered Beast ![USA]](../blob/master/db/00040000000D9D00.txt)
 
 </details>
 
 <details>
 <summary>3D Classics - Kid Icarus</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000055200.txt" rel="nofollow">3D Classics - Kid Icarus (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054200.txt" rel="nofollow">3D Classics - Kid Icarus (USA)</a><br>
+- [3D Classics - Kid Icarus ![EUR]](../blob/master/db/0004000000055200.txt)
+- [3D Classics - Kid Icarus ![USA]](../blob/master/db/0004000000054200.txt)
 
 </details>
 
 <details>
 <summary>3D Classics - Kirby's Adventure</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000055000.txt" rel="nofollow">3D Classics - Kirby's Adventure (EUR)</a><br>
+- [3D Classics - Kirby's Adventure ![EUR]](../blob/master/db/0004000000055000.txt)
 
 </details>
 
 <details>
 <summary>3D Classics - TwinBee</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000055300.txt" rel="nofollow">3D Classics - TwinBee (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054400.txt" rel="nofollow">3D Classics - TwinBee (USA)</a><br>
+- [3D Classics - TwinBee ![EUR]](../blob/master/db/0004000000055300.txt)
+- [3D Classics - TwinBee ![USA]](../blob/master/db/0004000000054400.txt)
 
 </details>
 
 <details>
 <summary>3D Classics - Urban Champion</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054500.txt" rel="nofollow">3D Classics - Urban Champion (USA)</a><br>
+- [3D Classics - Urban Champion ![USA]](../blob/master/db/0004000000054500.txt)
 
 </details>
 
 <details>
 <summary>3D Classics - Xevious</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054700.txt" rel="nofollow">3D Classics - Xevious (USA)</a><br>
+- [3D Classics - Xevious ![USA]](../blob/master/db/0004000000054700.txt)
 
 </details>
 
 <details>
 <summary>3D Sonic The Hedgehog</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DA000.txt" rel="nofollow">3D Sonic The Hedgehog (USA)</a><br>
+- [3D Sonic The Hedgehog ![USA]](../blob/master/db/00040000000DA000.txt)
 
 </details>
 
 <details>
 <summary>3D Space Harrier</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C0700.txt" rel="nofollow">3D Space Harrier (EUR)</a><br>
+- [3D Space Harrier ![EUR]](../blob/master/db/00040000000C0700.txt)
 
 </details>
 
 <details>
 <summary>3D Streets of Rage</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DE400.txt" rel="nofollow">3D Streets of Rage (EUR)</a><br>
+- [3D Streets of Rage ![EUR]](../blob/master/db/00040000000DE400.txt)
 
 </details>
 
 <details>
 <summary>7th Dragon III Code - VFD</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000018F800.txt" rel="nofollow">7th Dragon III Code - VFD (USA)</a><br>
+- [7th Dragon III Code - VFD ![USA]](../blob/master/db/000400000018F800.txt)
 
 </details>
 
 <details>
 <summary>10-in-1 Arcade Collection</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000E7300.txt" rel="nofollow">10-in-1 Arcade Collection (EUR)</a><br>
+- [10-in-1 Arcade Collection ![EUR]](../blob/master/db/00040000000E7300.txt)
 
 </details>
 
 <details>
 <summary>1001 Spikes</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008FE00.txt" rel="nofollow">1001 Spikes (USA)</a><br>
+- [1001 Spikes ![USA]](../blob/master/db/000400000008FE00.txt)
 
 </details>
 
@@ -101,76 +101,76 @@
 <details>
 <summary>Ace Combat - Assault Horizon Legacy+</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015A300.txt" rel="nofollow">Ace Combat - Assault Horizon Legacy+ (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015C000.txt" rel="nofollow">Ace Combat - Assault Horizon Legacy+ (USA)</a><br>
+- [Ace Combat - Assault Horizon Legacy+ ![EUR]](../blob/master/db/000400000015A300.txt)
+- [Ace Combat - Assault Horizon Legacy+ ![USA]](../blob/master/db/000400000015C000.txt)
 
 </details>
 
 <details>
 <summary>Adventure Bar Story</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015FE00.txt" rel="nofollow">Adventure Bar Story (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000160F00.txt" rel="nofollow">Adventure Bar Story (USA)</a><br>
+- [Adventure Bar Story ![EUR]](../blob/master/db/000400000015FE00.txt)
+- [Adventure Bar Story ![USA]](../blob/master/db/0004000000160F00.txt)
 
 </details>
 
 <details>
 <summary>Adventure Time - Explore the Dungeon Because I DONT KNOW!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000102600.txt" rel="nofollow">Adventure Time - Explore the Dungeon Because I DONT KNOW! (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ECD00.txt" rel="nofollow">Adventure Time - Explore the Dungeon Because I DONT KNOW! (USA)</a><br>
+- [Adventure Time - Explore the Dungeon Because I DONT KNOW! ![EUR]](../blob/master/db/0004000000102600.txt)
+- [Adventure Time - Explore the Dungeon Because I DONT KNOW! ![USA]](../blob/master/db/00040000000ECD00.txt)
 
 </details>
 
 <details>
 <summary>Adventure Time - The Secret of the Nameless Kingdom</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000137C00.txt" rel="nofollow">Adventure Time - The Secret of the Nameless Kingdom (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000126D00.txt" rel="nofollow">Adventure Time - The Secret of the Nameless Kingdom (USA)</a><br>
+- [Adventure Time - The Secret of the Nameless Kingdom ![EUR]](../blob/master/db/0004000000137C00.txt)
+- [Adventure Time - The Secret of the Nameless Kingdom ![USA]](../blob/master/db/0004000000126D00.txt)
 
 </details>
 
 <details>
 <summary>All Kamen Rider - Rider Revolution</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019CD00.txt" rel="nofollow">All Kamen Rider - Rider Revolution (JPN)</a><br>
+- [All Kamen Rider - Rider Revolution ![JPN]](../blob/master/db/000400000019CD00.txt)
 
 </details>
 
 <details>
 <summary>Alliance Alive</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CCD00.txt" rel="nofollow">Alliance Alive (USA)</a><br>
+- [Alliance Alive ![USA]](../blob/master/db/00040000001CCD00.txt)
 
 </details>
 
 <details>
 <summary>Animal Crossing - New Leaf</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000086400.txt" rel="nofollow">Animal Crossing - New Leaf (EUR)</a><br>
+- [Animal Crossing - New Leaf ![EUR]](../blob/master/db/0004000000086400.txt)
 
 </details>
 
 <details>
 <summary>Asphalt 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000034C00.txt" rel="nofollow">Asphalt 3D (USA)</a><br>
+- [Asphalt 3D ![USA]](../blob/master/db/0004000000034C00.txt)
 
 </details>
 
 <details>
 <summary>Azure Striker Gunvolt</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000165600.txt" rel="nofollow">Azure Striker Gunvolt (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014C800.txt" rel="nofollow">Azure Striker Gunvolt (USA)</a><br>
+- [Azure Striker Gunvolt ![EUR]](../blob/master/db/0004000000165600.txt)
+- [Azure Striker Gunvolt ![USA]](../blob/master/db/000400000014C800.txt)
 
 </details>
 
 <details>
 <summary>Azure Striker Gunvolt 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A6E00.txt" rel="nofollow">Azure Striker Gunvolt 2 (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000196A00.txt" rel="nofollow">Azure Striker Gunvolt 2 (USA)</a><br>
+- [Azure Striker Gunvolt 2 ![EUR]](../blob/master/db/00040000001A6E00.txt)
+- [Azure Striker Gunvolt 2 ![USA]](../blob/master/db/0004000000196A00.txt)
 
 </details>
 
@@ -179,75 +179,75 @@
 <details>
 <summary>Batman - Arkham Origins Blackgate</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D6B00.txt" rel="nofollow">Batman - Arkham Origins Blackgate (USA)</a><br>
+- [Batman - Arkham Origins Blackgate ![USA]](../blob/master/db/00040000000D6B00.txt)
 
 </details>
 
 <details>
 <summary>Ben 10 - Omniverse 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F1B00.txt" rel="nofollow">Ben 10 - Omniverse 2 (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F2D00.txt" rel="nofollow">Ben 10 - Omniverse 2 (USA)</a><br>
+- [Ben 10 - Omniverse 2 ![EUR]](../blob/master/db/00040000000F1B00.txt)
+- [Ben 10 - Omniverse 2 ![USA]](../blob/master/db/00040000000F2D00.txt)
 
 </details>
 
 <details>
 <summary>Best of Arcade Games</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FBD00.txt" rel="nofollow">Best of Arcade Games (EUR)</a><br>
+- [Best of Arcade Games ![EUR]](../blob/master/db/00040000000FBD00.txt)
 
 </details>
 
 <details>
 <summary>Best of Mahjong</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012C300.txt" rel="nofollow">Best of Mahjong (EUR)</a><br>
+- [Best of Mahjong ![EUR]](../blob/master/db/000400000012C300.txt)
 
 </details>
 
 <details>
 <summary>Best of Solitaire</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012C400.txt" rel="nofollow">Best of Solitaire (EUR)</a><br>
+- [Best of Solitaire ![EUR]](../blob/master/db/000400000012C400.txt)
 
 </details>
 
 <details>
 <summary>Biohazard Revelations</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A0000.txt" rel="nofollow">Biohazard Revelations (TWN)</a><br>
+- [Biohazard Revelations ![TWN]](../blob/master/db/00040000000A0000.txt)
 
 </details>
 
 <details>
 <summary>Blazblue - Continuum Shift II</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004AC00.txt" rel="nofollow">Blazblue - Continuum Shift II (USA)</a><br>
+- [Blazblue - Continuum Shift II ![USA]](../blob/master/db/000400000004AC00.txt)
 
 </details>
 
 <details>
 <summary>BOXBOY!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000154600.txt" rel="nofollow">BOXBOY! (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000154500.txt" rel="nofollow">BOXBOY! (USA)</a><br>
+- [BOXBOY! ![EUR]](../blob/master/db/0004000000154600.txt)
+- [BOXBOY! ![USA]](../blob/master/db/0004000000154500.txt)
 
 </details>
 
 <details>
 <summary>Bravely Default</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FC600.txt" rel="nofollow">Bravely Default (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FC500.txt" rel="nofollow">Bravely Default (USA)</a><br>
+- [Bravely Default ![EUR]](../blob/master/db/00040000000FC600.txt)
+- [Bravely Default ![USA]](../blob/master/db/00040000000FC500.txt)
 
 </details>
 
 <details>
 <summary>Bravely Second - End Layer</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017BB00.txt" rel="nofollow">Bravely Second - End Layer (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DC800.txt" rel="nofollow">Bravely Second - End Layer (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017BA00.txt" rel="nofollow">Bravely Second - End Layer (USA)</a><br>
+- [Bravely Second - End Layer ![EUR]](../blob/master/db/000400000017BB00.txt)
+- [Bravely Second - End Layer ![JPN]](../blob/master/db/00040000000DC800.txt)
+- [Bravely Second - End Layer ![USA]](../blob/master/db/000400000017BA00.txt)
 
 </details>
 
@@ -256,164 +256,164 @@
 <details>
 <summary>Candy Match 3</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000109100.txt" rel="nofollow">Candy Match 3 (EUR)</a><br>
+- [Candy Match 3 ![EUR]](../blob/master/db/0004000000109100.txt)
 
 </details>
 
 <details>
 <summary>Captain Toad - Treasure Tracker</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CB100.txt" rel="nofollow">Captain Toad - Treasure Tracker (USA)</a><br>
+- [Captain Toad - Treasure Tracker ![USA]](../blob/master/db/00040000001CB100.txt)
 
 </details>
 
 <details>
 <summary>Cardfight!! Vanguard - Lock On Victory!!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000120700.txt" rel="nofollow">Cardfight!! Vanguard - Lock On Victory!! (JPN)</a><br>
+- [Cardfight!! Vanguard - Lock On Victory!! ![JPN]](../blob/master/db/0004000000120700.txt)
 
 </details>
 
 <details>
 <summary>Carnival Games - Wild West 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000073D00.txt" rel="nofollow">Carnival Games - Wild West 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000061400.txt" rel="nofollow">Carnival Games - Wild West 3D (USA)</a><br>
+- [Carnival Games - Wild West 3D ![EUR]](../blob/master/db/0004000000073D00.txt)
+- [Carnival Games - Wild West 3D ![USA]](../blob/master/db/0004000000061400.txt)
 
 </details>
 
 <details>
 <summary>Cars 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006A400.txt" rel="nofollow">Cars 2 (USA)</a><br>
+- [Cars 2 ![USA]](../blob/master/db/000400000006A400.txt)
 
 </details>
 
 <details>
 <summary>Castle Conqueror EX</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000155500.txt" rel="nofollow">Castle Conqueror EX (EUR)</a><br>
+- [Castle Conqueror EX ![EUR]](../blob/master/db/0004000000155500.txt)
 
 </details>
 
 <details>
 <summary>Castlevania</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000015400.txt" rel="nofollow">Castlevania (NES Inject) (USA)</a><br>
+- [Castlevania (NES Inject) ![USA]](../blob/master/db/0004000000015400.txt)
 
 </details>
 
 <details>
 <summary>Cats & Dogs - Pets at Play</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000084B00.txt" rel="nofollow">Cats & Dogs - Pets at Play (EUR)</a><br>
+- [Cats & Dogs - Pets at Play ![EUR]](../blob/master/db/0004000000084B00.txt)
 
 </details>
 
 <details>
 <summary>Cave Story 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004A100.txt" rel="nofollow">Cave Story 3D (USA)</a><br>
+- [Cave Story 3D ![USA]](../blob/master/db/000400000004A100.txt)
 
 </details>
 
 <details>
 <summary>Centipede - Infestation</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004AD00.txt" rel="nofollow">Centipede - Infestation (USA)</a><br>
+- [Centipede - Infestation ![USA]](../blob/master/db/000400000004AD00.txt)
 
 </details>
 
 <details>
 <summary>Chain Blaster</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DCC00.txt" rel="nofollow">Chain Blaster (USA)</a><br>
+- [Chain Blaster ![USA]](../blob/master/db/00040000000DCC00.txt)
 
 </details>
 
 <details>
 <summary>Chibi-Robo! Photo Finder</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000107C00.txt" rel="nofollow">Chibi-Robo! Photo Finder (USA)</a><br>
+- [Chibi-Robo! Photo Finder ![USA]](../blob/master/db/0004000000107C00.txt)
 
 </details>
 
 <details>
 <summary>Chibi-Robo! Zip Lash</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000162F00.txt" rel="nofollow">Chibi-Robo! Zip Lash (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000163000.txt" rel="nofollow">Chibi-Robo! Zip Lash (USA)</a><br>
+- [Chibi-Robo! Zip Lash ![EUR]](../blob/master/db/0004000000162F00.txt)
+- [Chibi-Robo! Zip Lash ![USA]](../blob/master/db/0004000000163000.txt)
 
 </details>
 
 <details>
 <summary>Chousoku Henkei Gyrozetter - Albatross no Tsubasa</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000059C00.txt" rel="nofollow">Chousoku Henkei Gyrozetter - Albatross no Tsubasa (JPN)</a><br>
+- [Chousoku Henkei Gyrozetter - Albatross no Tsubasa ![JPN]](../blob/master/db/0004000000059C00.txt)
 
 </details>
 
 <details>
 <summary>Citizens of Earth</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000136E00.txt" rel="nofollow">Citizens of Earth (EUR)</a><br>
+- [Citizens of Earth ![EUR]](../blob/master/db/0004000000136E00.txt)
 
 </details>
 
 <details>
 <summary>Classic Games Overload - Card & Puzzle Edition</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000091700.txt" rel="nofollow">Classic Games Overload - Card & Puzzle Edition (EUR)</a><br>
+- [Classic Games Overload - Card & Puzzle Edition ![EUR]](../blob/master/db/0004000000091700.txt)
 
 </details>
 
 <details>
 <summary>Code of Princess</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A2C00.txt" rel="nofollow">Code of Princess (USA)</a><br>
+- [Code of Princess ![USA]](../blob/master/db/00040000000A2C00.txt)
 
 </details>
 
 <details>
 <summary>Conception II - Children of the Seven Stars</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CF600.txt" rel="nofollow">Conception II - Children of the Seven Stars (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000112C00.txt" rel="nofollow">Conception II - Children of the Seven Stars (USA)</a><br>
+- [Conception II - Children of the Seven Stars ![JPN]](../blob/master/db/00040000000CF600.txt)
+- [Conception II - Children of the Seven Stars ![USA]](../blob/master/db/0004000000112C00.txt)
 
 </details>
 
 <details>
 <summary>Contra</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000007500.txt" rel="nofollow">Contra (NES Inject) (USA)</a><br>
+- [Contra (NES Inject) ![USA]](../blob/master/db/0004000000007500.txt)
 
 </details>
 
 <details>
 <summary>Crash Time 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000066200.txt" rel="nofollow">Crash Time 3D (EUR)</a><br>
+- [Crash Time 3D ![EUR]](../blob/master/db/0004000000066200.txt)
 
 </details>
 
 <details>
 <summary>Crayon Shin Chan - Uchuu de Achoo! Yuujou no Oba Karate!!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000071F00.txt" rel="nofollow">Crayon Shin Chan - Uchuu de Achoo! Yuujou no Oba Karate!! (JPN)</a><br>
+- [Crayon Shin Chan - Uchuu de Achoo! Yuujou no Oba Karate!! ![JPN]](../blob/master/db/0004000000071F00.txt)
 
 </details>
 
 <details>
 <summary>Creeping Terror</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CB600.txt" rel="nofollow">Creeping Terror (USA)</a><br>
+- [Creeping Terror ![USA]](../blob/master/db/00040000001CB600.txt)
 
 </details>
 
 <details>
 <summary>Culdcept Revolt</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001BEC00.txt" rel="nofollow">Culdcept Revolt (USA)</a><br>
+- [Culdcept Revolt ![USA]](../blob/master/db/00040000001BEC00.txt)
 
 </details>
 
@@ -422,190 +422,190 @@
 <details>
 <summary>Dead or Alive - Dimensions</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000034F00.txt" rel="nofollow">Dead or Alive - Dimensions (USA)</a><br>
+- [Dead or Alive - Dimensions ![USA]](../blob/master/db/0004000000034F00.txt)
 
 </details>
 
 <details>
 <summary>Deer Drive Legends</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000061F00.txt" rel="nofollow">Deer Drive Legends (USA)</a><br>
+- [Deer Drive Legends ![USA]](../blob/master/db/0004000000061F00.txt)
 
 </details>
 
 <details>
 <summary>Deer Hunting King</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000092600.txt" rel="nofollow">Deer Hunting King (USA)</a><br>
+- [Deer Hunting King ![USA]](../blob/master/db/0004000000092600.txt)
 
 </details>
 
 <details>
 <summary>Dementium Remastered</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000161B00.txt" rel="nofollow">Dementium Remastered (USA)</a><br>
+- [Dementium Remastered ![USA]](../blob/master/db/0004000000161B00.txt)
 
 </details>
 
 <details>
 <summary>Demon King Box</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000134900.txt" rel="nofollow">Demon King Box (USA)</a><br>
+- [Demon King Box ![USA]](../blob/master/db/0004000000134900.txt)
 
 </details>
 
 <details>
 <summary>Digimon World Re-Digitize - Decode</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AFC00.txt" rel="nofollow">Digimon World Re-Digitize - Decode (JPN)</a><br>
+- [Digimon World Re-Digitize - Decode ![JPN]](../blob/master/db/00040000000AFC00.txt)
 
 </details>
 
 <details>
 <summary>Dillons Rolling Western</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007C400.txt" rel="nofollow">Dillons Rolling Western (USA)</a><br>
+- [Dillons Rolling Western ![USA]](../blob/master/db/000400000007C400.txt)
 
 </details>
 
 <details>
 <summary>Disney Epic Mickey - Power of Illusion</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B0A00.txt" rel="nofollow">Disney Epic Mickey - Power of Illusion (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A2D00.txt" rel="nofollow">Disney Epic Mickey - Power of Illusion (USA)</a><br>
+- [Disney Epic Mickey - Power of Illusion ![EUR]](../blob/master/db/00040000000B0A00.txt)
+- [Disney Epic Mickey - Power of Illusion ![USA]](../blob/master/db/00040000000A2D00.txt)
 
 </details>
 
 <details>
 <summary>Disney Magical World</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EA900.txt" rel="nofollow">Disney Magical World (USA)</a><br>
+- [Disney Magical World ![USA]](../blob/master/db/00040000000EA900.txt)
 
 </details>
 
 <details>
 <summary>Doctor Lautrec and the Forgotten Knights</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000036800.txt" rel="nofollow">Doctor Lautrec and the Forgotten Knights (USA)</a><br>
+- [Doctor Lautrec and the Forgotten Knights ![USA]](../blob/master/db/0004000000036800.txt)
 
 </details>
 
 <details>
 <summary>Donkey Kong</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000041D00.txt" rel="nofollow">Donkey Kong (GB VC) (USA)</a><br>
+- [Donkey Kong (GB VC) ![USA]](../blob/master/db/0004000000041D00.txt)
 
 </details>
 
 <details>
 <summary>Donkey Kong Country Returns 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CCF00.txt" rel="nofollow">Donkey Kong Country Returns 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CC000.txt" rel="nofollow">Donkey Kong Country Returns 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CCE00.txt" rel="nofollow">Donkey Kong Country Returns 3D (USA)</a><br>
+- [Donkey Kong Country Returns 3D ![EUR]](../blob/master/db/00040000000CCF00.txt)
+- [Donkey Kong Country Returns 3D ![JPN]](../blob/master/db/00040000000CC000.txt)
+- [Donkey Kong Country Returns 3D ![USA]](../blob/master/db/00040000000CCE00.txt)
 
 </details>
 
 <details>
 <summary>Donkey Kong Land</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000050100.txt" rel="nofollow">Donkey Kong Land (GB VC) (USA)</a><br>
+- [Donkey Kong Land (GB VC) ![USA]](../blob/master/db/0004000000050100.txt)
 
 </details>
 
 <details>
 <summary>Donkey Kong Land 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011A300.txt" rel="nofollow">Donkey Kong Land 2 (GB VC) (USA)</a><br>
+- [Donkey Kong Land 2 (GB VC) ![USA]](../blob/master/db/000400000011A300.txt)
 
 </details>
 
 <details>
 <summary>Donkey Kong Land 3</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011A600.txt" rel="nofollow">Donkey Kong Land 3 (GB VC) (USA)</a><br>
+- [Donkey Kong Land 3 (GB VC) ![USA]](../blob/master/db/000400000011A600.txt)
 
 </details>
 
 <details>
 <summary>Dragon Ball Fusions</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000196D00.txt" rel="nofollow">Dragon Ball Fusions (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001AA900.txt" rel="nofollow">Dragon Ball Fusions (USA)</a><br>
+- [Dragon Ball Fusions ![JPN]](../blob/master/db/0004000000196D00.txt)
+- [Dragon Ball Fusions ![USA]](../blob/master/db/00040000001AA900.txt)
 
 </details>
 
 <details>
 <summary>Dragon Ball Heroes - Ultimate Mission</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AD900.txt" rel="nofollow">Dragon Ball Heroes - Ultimate Mission (JPN)</a><br>
+- [Dragon Ball Heroes - Ultimate Mission ![JPN]](../blob/master/db/00040000000AD900.txt)
 
 </details>
 
 <details>
 <summary>Dragon Ball Heroes - Ultimate Mission 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000120600.txt" rel="nofollow">Dragon Ball Heroes - Ultimate Mission 2 (JPN)</a><br>
+- [Dragon Ball Heroes - Ultimate Mission 2 ![JPN]](../blob/master/db/0004000000120600.txt)
 
 </details>
 
 <details>
 <summary>Dragon Ball Z - Extreme Butoden</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000169600.txt" rel="nofollow">Dragon Ball Z - Extreme Butoden (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016CD00.txt" rel="nofollow">Dragon Ball Z - Extreme Butoden (USA)</a><br>
+- [Dragon Ball Z - Extreme Butoden ![EUR]](../blob/master/db/0004000000169600.txt)
+- [Dragon Ball Z - Extreme Butoden ![USA]](../blob/master/db/000400000016CD00.txt)
 
 </details>
 
 <details>
 <summary>Dragon Quest Monsters - Joker 3</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016AD00.txt" rel="nofollow">Dragon Quest Monsters - Joker 3 (JPN)</a><br>
+- [Dragon Quest Monsters - Joker 3 ![JPN]](../blob/master/db/000400000016AD00.txt)
 
 </details>
 
 <details>
 <summary>Dragon Quest Monsters - Terry no Wonderland 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000074600.txt" rel="nofollow">Dragon Quest Monsters - Terry no Wonderland 3D (JPN)</a><br>
+- [Dragon Quest Monsters - Terry no Wonderland 3D ![JPN]](../blob/master/db/0004000000074600.txt)
 
 </details>
 
 <details>
 <summary>Dragon Quest Monsters 2 - Iru to Ruka no Fushigi na Fushigi na Kagi</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CF500.txt" rel="nofollow">Dragon Quest Monsters 2 - Iru to Ruka no Fushigi na Fushigi na Kagi (JPN)</a><br>
+- [Dragon Quest Monsters 2 - Iru to Ruka no Fushigi na Fushigi na Kagi ![JPN]](../blob/master/db/00040000000CF500.txt)
 
 </details>
 
 <details>
 <summary>Dragon Quest VII - Fragments of the Forgotten Past</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000018F000.txt" rel="nofollow">Dragon Quest VII - Fragments of the Forgotten Past (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000065E00.txt" rel="nofollow">Dragon Quest VII - Fragments of the Forgotten Past (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000018EF00.txt" rel="nofollow">Dragon Quest VII - Fragments of the Forgotten Past (USA)</a><br>
+- [Dragon Quest VII - Fragments of the Forgotten Past ![EUR]](../blob/master/db/000400000018F000.txt)
+- [Dragon Quest VII - Fragments of the Forgotten Past ![JPN]](../blob/master/db/0004000000065E00.txt)
+- [Dragon Quest VII - Fragments of the Forgotten Past ![USA]](../blob/master/db/000400000018EF00.txt)
 
 </details>
 
 <details>
 <summary>Dragon Quest VIII - Journey of the Cursed King</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000018F200.txt" rel="nofollow">Dragon Quest VIII - Journey of the Cursed King (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000018F100.txt" rel="nofollow">Dragon Quest VIII - Journey of the Cursed King (USA)</a><br>
+- [Dragon Quest VIII - Journey of the Cursed King ![EUR]](../blob/master/db/000400000018F200.txt)
+- [Dragon Quest VIII - Journey of the Cursed King ![USA]](../blob/master/db/000400000018F100.txt)
 
 </details>
 
 <details>
 <summary>DreamWorks Super Star Kartz</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004CC00.txt" rel="nofollow">DreamWorks Super Star Kartz (USA)</a><br>
+- [DreamWorks Super Star Kartz ![USA]](../blob/master/db/000400000004CC00.txt)
 
 </details>
 
 <details>
 <summary>Driver - Renegade 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000036000.txt" rel="nofollow">Driver - Renegade 3D (USA)</a><br>
+- [Driver - Renegade 3D ![USA]](../blob/master/db/0004000000036000.txt)
 
 </details>
 
@@ -614,62 +614,62 @@
 <details>
 <summary>Etrian Mystery Dungeon</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015B200.txt" rel="nofollow">Etrian Mystery Dungeon (USA)</a><br>
+- [Etrian Mystery Dungeon ![USA]](../blob/master/db/000400000015B200.txt)
 
 </details>
 
 <details>
 <summary>Etrian Odyssey 2 Untold - The Fafnir Knight</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016E900.txt" rel="nofollow">Etrian Odyssey 2 Untold - The Fafnir Knight (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015F200.txt" rel="nofollow">Etrian Odyssey 2 Untold - The Fafnir Knight (USA)</a><br>
+- [Etrian Odyssey 2 Untold - The Fafnir Knight ![EUR]](../blob/master/db/000400000016E900.txt)
+- [Etrian Odyssey 2 Untold - The Fafnir Knight ![USA]](../blob/master/db/000400000015F200.txt)
 
 </details>
 
 <details>
 <summary>Etrian Odyssey IV - Legends of the Titan</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EA600.txt" rel="nofollow">Etrian Odyssey IV - Legends of the Titan (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000BD300.txt" rel="nofollow">Etrian Odyssey IV - Legends of the Titan (USA)</a><br>
+- [Etrian Odyssey IV - Legends of the Titan ![EUR]](../blob/master/db/00040000000EA600.txt)
+- [Etrian Odyssey IV - Legends of the Titan ![USA]](../blob/master/db/00040000000BD300.txt)
 
 </details>
 
 <details>
 <summary>Etrian Odyssey Nexus</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D5200.txt" rel="nofollow">Etrian Odyssey Nexus (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D4E00.txt" rel="nofollow">Etrian Odyssey Nexus (USA)</a><br>
+- [Etrian Odyssey Nexus ![EUR]](../blob/master/db/00040000001D5200.txt)
+- [Etrian Odyssey Nexus ![USA]](../blob/master/db/00040000001D4E00.txt)
 
 </details>
 
 <details>
 <summary>Etrian Odyssey Untold - The Millennium Girl</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010EB00.txt" rel="nofollow">Etrian Odyssey Untold - The Millennium Girl (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EC700.txt" rel="nofollow">Etrian Odyssey Untold - The Millennium Girl (USA)</a><br>
+- [Etrian Odyssey Untold - The Millennium Girl ![EUR]](../blob/master/db/000400000010EB00.txt)
+- [Etrian Odyssey Untold - The Millennium Girl ![USA]](../blob/master/db/00040000000EC700.txt)
 
 </details>
 
 <details>
 <summary>Etrian Odyssey V - Beyond the Myth</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C5300.txt" rel="nofollow">Etrian Odyssey V - Beyond the Myth (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C5100.txt" rel="nofollow">Etrian Odyssey V - Beyond the Myth (USA)</a><br>
+- [Etrian Odyssey V - Beyond the Myth ![EUR]](../blob/master/db/00040000001C5300.txt)
+- [Etrian Odyssey V - Beyond the Myth ![USA]](../blob/master/db/00040000001C5100.txt)
 
 </details>
 
 <details>
 <summary>Ever Oasis</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A4900.txt" rel="nofollow">Ever Oasis (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A4800.txt" rel="nofollow">Ever Oasis (USA)</a><br>
+- [Ever Oasis ![EUR]](../blob/master/db/00040000001A4900.txt)
+- [Ever Oasis ![USA]](../blob/master/db/00040000001A4800.txt)
 
 </details>
 
 <details>
 <summary>Excave</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000158500.txt" rel="nofollow">Excave (USA)</a><br>
+- [Excave ![USA]](../blob/master/db/0004000000158500.txt)
 
 </details>
 
@@ -678,115 +678,109 @@
 <details>
 <summary>Fantasy Life</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000113100.txt" rel="nofollow">Fantasy Life (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000113200.txt" rel="nofollow">Fantasy Life (USA)</a><br>
+- [Fantasy Life ![EUR]](../blob/master/db/0004000000113100.txt)
+- [Fantasy Life ![USA]](../blob/master/db/0004000000113200.txt)
 
 </details>
 
 <details>
 <summary>Fantasy Life Link!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000E9C00.txt" rel="nofollow">Fantasy Life Link! (JPN)</a><br>
+- [Fantasy Life Link! ![JPN]](../blob/master/db/00040000000E9C00.txt)
 
 </details>
 
 <details>
 <summary>Fast & Furious - Showdown</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B6200.txt" rel="nofollow">Fast & Furious - Showdown (USA)</a><br>
+- [Fast & Furious - Showdown ![USA]](../blob/master/db/00040000000B6200.txt)
 
 </details>
 
 <details>
 <summary>Fifa 15</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000013CA00.txt" rel="nofollow">Fifa 15 (EUR)</a><br>
+- [Fifa 15 ![EUR]](../blob/master/db/000400000013CA00.txt)
 
 </details>
 
 <details>
 <summary>Final Fantasy Explorers</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016E700.txt" rel="nofollow">Final Fantasy Explorers (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010E200.txt" rel="nofollow">Final Fantasy Explorers (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016ED00.txt" rel="nofollow">Final Fantasy Explorers (USA)</a><br>
+- [Final Fantasy Explorers ![EUR]](../blob/master/db/000400000016E700.txt)
+- [Final Fantasy Explorers ![JPN]](../blob/master/db/000400000010E200.txt)
+- [Final Fantasy Explorers ![USA]](../blob/master/db/000400000016ED00.txt)
 
 </details>
 
 <details>
 <summary>Fire Emblem - Awakening</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009F100.txt" rel="nofollow">Fire Emblem - Awakening (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A0500.txt" rel="nofollow">Fire Emblem - Awakening (USA)</a><br>
+- [Fire Emblem - Awakening ![EUR]](../blob/master/db/000400000009F100.txt)
+- [Fire Emblem - Awakening ![USA]](../blob/master/db/00040000000A0500.txt)
 
 </details>
 
 <details>
 <summary>Fire Emblem Echoes - Shadows of Valentia</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B4100.txt" rel="nofollow">Fire Emblem Echoes - Shadows of Valentia (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B4000.txt" rel="nofollow">Fire Emblem Echoes - Shadows of Valentia (USA)</a><br>
+- [Fire Emblem Echoes - Shadows of Valentia ![EUR]](../blob/master/db/00040000001B4100.txt)
+- [Fire Emblem Echoes - Shadows of Valentia ![USA]](../blob/master/db/00040000001B4000.txt)
 
 </details>
 
 <details>
 <summary>Fire Emblem Fates - Birthright</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179500.txt" rel="nofollow">Fire Emblem Fates - Birthright (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179400.txt" rel="nofollow">Fire Emblem Fates - Birthright (USA)</a><br>
+- [Fire Emblem Fates - Birthright ![EUR]](../blob/master/db/0004000000179500.txt)
+- [Fire Emblem Fates - Birthright ![USA]](../blob/master/db/0004000000179400.txt)
 
 </details>
 
 <details>
 <summary>Fire Emblem Fates - Conquest</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179700.txt" rel="nofollow">Fire Emblem Fates - Conquest (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179600.txt" rel="nofollow">Fire Emblem Fates - Conquest (USA)</a><br>
+- [Fire Emblem Fates - Conquest ![EUR]](../blob/master/db/0004000000179700.txt)
+- [Fire Emblem Fates - Conquest ![USA]](../blob/master/db/0004000000179600.txt)
 
 </details>
 
 <details>
 <summary>Fire Emblem Fates - Special Edition</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017A800.txt" rel="nofollow">Fire Emblem Fates - Special Edition (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179800.txt" rel="nofollow">Fire Emblem Fates - Special Edition (USA)</a><br>
-
-</details>
-
-<details>
-<summary>Fire Emblem If - Special Edition</summary>
-
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012DE00.txt" rel="nofollow">Fire Emblem If - Special Edition (JPN)</a><br>
+- [Fire Emblem Fates - Special Edition ![EUR]](../blob/master/db/000400000017A800.txt)
+- [Fire Emblem Fates - Special Edition ![JPN]](../blob/master/db/000400000012DE00.txt)
+- [Fire Emblem Fates - Special Edition ![USA]](../blob/master/db/0004000000179800.txt)
 
 </details>
 
 <details>
 <summary>Fossil Fighters Frontier</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012DB00.txt" rel="nofollow">Fossil Fighters Frontier (USA)</a><br>
+- [Fossil Fighters Frontier ![USA]](../blob/master/db/000400000012DB00.txt)
 
 </details>
 
 <details>
 <summary>Freakyforms Deluxe - Your Creations, Alive!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000093300.txt" rel="nofollow">Freakyforms Deluxe - Your Creations, Alive! (EUR)</a><br>
+- [Freakyforms Deluxe - Your Creations, Alive! ![EUR]](../blob/master/db/0004000000093300.txt)
 
 </details>
 
 <details>
 <summary>Frogger 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000056100.txt" rel="nofollow">Frogger 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000053800.txt" rel="nofollow">Frogger 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000036900.txt" rel="nofollow">Frogger 3D (USA)</a><br>
+- [Frogger 3D ![EUR]](../blob/master/db/0004000000056100.txt)
+- [Frogger 3D ![JPN]](../blob/master/db/0004000000053800.txt)
+- [Frogger 3D ![USA]](../blob/master/db/0004000000036900.txt)
 
 </details>
 
 <details>
 <summary>Fun! Fun! Minigolf Touch!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000052100.txt" rel="nofollow">Fun! Fun! Minigolf Touch! (EUR)</a><br>
+- [Fun! Fun! Minigolf Touch! ![EUR]](../blob/master/db/0004000000052100.txt)
 
 </details>
 
@@ -795,42 +789,42 @@
 <details>
 <summary>Gaist Crusher God</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012AD00.txt" rel="nofollow">Gaist Crusher God (JPN)</a><br>
+- [Gaist Crusher God ![JPN]](../blob/master/db/000400000012AD00.txt)
 
 </details>
 
 <details>
 <summary>Garfield Kart</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000168900.txt" rel="nofollow">Garfield Kart (EUR)</a><br>
+- [Garfield Kart ![EUR]](../blob/master/db/0004000000168900.txt)
 
 </details>
 
 <details>
 <summary>Girls Fashion Shoot</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B4800.txt" rel="nofollow">Girls Fashion Shoot (EUR)</a><br>
+- [Girls Fashion Shoot ![EUR]](../blob/master/db/00040000000B4800.txt)
 
 </details>
 
 <details>
 <summary>Gravity Falls - Legend of the Gnome Gemulets</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014D900.txt" rel="nofollow">Gravity Falls - Legend of the Gnome Gemulets (EUR)</a><br>
+- [Gravity Falls - Legend of the Gnome Gemulets ![EUR]](../blob/master/db/000400000014D900.txt)
 
 </details>
 
 <details>
 <summary>Gunman Clive</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B8F00.txt" rel="nofollow">Gunman Clive (USA)</a><br>
+- [Gunman Clive ![USA]](../blob/master/db/00040000000B8F00.txt)
 
 </details>
 
 <details>
 <summary>Gyakuten Saiban 123 - Naruhodo Selection</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000108800.txt" rel="nofollow">Gyakuten Saiban 123 - Naruhodo Selection (JPN)</a><br>
+- [Gyakuten Saiban 123 - Naruhodo Selection ![JPN]](../blob/master/db/0004000000108800.txt)
 
 </details>
 
@@ -839,98 +833,98 @@
 <details>
 <summary>Hako Boy! Mouhito Hako</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017F800.txt" rel="nofollow">Hako Boy! Mouhito Hako (JPN)</a><br>
+- [Hako Boy! Mouhito Hako ![JPN]](../blob/master/db/000400000017F800.txt)
 
 </details>
 
 <details>
 <summary>Harvest Moon - Skytree Village</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A6900.txt" rel="nofollow">Harvest Moon - Skytree Village (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A3500.txt" rel="nofollow">Harvest Moon - Skytree Village (USA)</a><br>
+- [Harvest Moon - Skytree Village ![EUR]](../blob/master/db/00040000001A6900.txt)
+- [Harvest Moon - Skytree Village ![USA]](../blob/master/db/00040000001A3500.txt)
 
 </details>
 
 <details>
 <summary>Harvest Moon 3D - A New Beginning</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EAE00.txt" rel="nofollow">Harvest Moon 3D - A New Beginning (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A5900.txt" rel="nofollow">Harvest Moon 3D - A New Beginning (USA)</a><br>
+- [Harvest Moon 3D - A New Beginning ![EUR]](../blob/master/db/00040000000EAE00.txt)
+- [Harvest Moon 3D - A New Beginning ![USA]](../blob/master/db/00040000000A5900.txt)
 
 </details>
 
 <details>
 <summary>Harvest Moon 3D - The Lost Valley</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012BE00.txt" rel="nofollow">Harvest Moon 3D - The Lost Valley (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010F600.txt" rel="nofollow">Harvest Moon 3D - The Lost Valley (USA)</a><br>
+- [Harvest Moon 3D - The Lost Valley ![EUR]](../blob/master/db/000400000012BE00.txt)
+- [Harvest Moon 3D - The Lost Valley ![USA]](../blob/master/db/000400000010F600.txt)
 
 </details>
 
 <details>
 <summary>Harvest Moon 3D - The Tale of Two Towns</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000047900.txt" rel="nofollow">Harvest Moon 3D - The Tale of Two Towns (USA)</a><br>
+- [Harvest Moon 3D - The Tale of Two Towns ![USA]](../blob/master/db/0004000000047900.txt)
 
 </details>
 
 <details>
 <summary>Hatsune Miku - Project Mirai DX</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000148900.txt" rel="nofollow">Hatsune Miku - Project Mirai DX (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000148C00.txt" rel="nofollow">Hatsune Miku - Project Mirai DX (USA)</a><br>
+- [Hatsune Miku - Project Mirai DX ![EUR]](../blob/master/db/0004000000148900.txt)
+- [Hatsune Miku - Project Mirai DX ![USA]](../blob/master/db/0004000000148C00.txt)
 
 </details>
 
 <details>
 <summary>Heavy Fire - Black Arms 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FBE00.txt" rel="nofollow">Heavy Fire - Black Arms 3D (EUR)</a><br>
+- [Heavy Fire - Black Arms 3D ![EUR]](../blob/master/db/00040000000FBE00.txt)
 
 </details>
 
 <details>
 <summary>Heavy Fire - Special Ops</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AAF00.txt" rel="nofollow">Heavy Fire - Special Ops (USA)</a><br>
+- [Heavy Fire - Special Ops ![USA]](../blob/master/db/00040000000AAF00.txt)
 
 </details>
 
 <details>
 <summary>Heavy Fire - The Chosen Few</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D5000.txt" rel="nofollow">Heavy Fire - The Chosen Few (EUR)</a><br>
+- [Heavy Fire - The Chosen Few ![EUR]](../blob/master/db/00040000000D5000.txt)
 
 </details>
 
 <details>
 <summary>Hero Bank</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000101300.txt" rel="nofollow">Hero Bank (JPN)</a><br>
+- [Hero Bank ![JPN]](../blob/master/db/0004000000101300.txt)
 
 </details>
 
 <details>
 <summary>Hero Bank 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000144300.txt" rel="nofollow">Hero Bank 2 (JPN)</a><br>
+- [Hero Bank 2 ![JPN]](../blob/master/db/0004000000144300.txt)
 
 </details>
 
 <details>
 <summary>Hey! Pikmin</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001AF800.txt" rel="nofollow">Hey! Pikmin (EUR)</a><br>
+- [Hey! Pikmin ![EUR]](../blob/master/db/00040000001AF800.txt)
 
 </details>
 
 <details>
 <summary>Hyrule Warriors - Legends</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017EB00.txt" rel="nofollow">Hyrule Warriors - Legends (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017D500.txt" rel="nofollow">Hyrule Warriors - Legends (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017EA00.txt" rel="nofollow">Hyrule Warriors - Legends (USA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400020017D501.txt" rel="nofollow">Hyrule Warriors - Legends DEMO (JPN)</a><br>
+- [Hyrule Warriors - Legends ![EUR]](../blob/master/db/000400000017EB00.txt)
+- [Hyrule Warriors - Legends ![JPN]](../blob/master/db/000400000017D500.txt)
+- [Hyrule Warriors - Legends ![USA]](../blob/master/db/000400000017EA00.txt)
+- [Hyrule Warriors - Legends DEMO ![JPN]](../blob/master/db/000400020017D501.txt)
 
 </details>
 
@@ -939,131 +933,131 @@
 <details>
 <summary>I Love my Pets</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D1400.txt" rel="nofollow">I Love my Pets (EUR)</a><br>
+- [I Love my Pets ![EUR]](../blob/master/db/00040000000D1400.txt)
 
 </details>
 
 <details>
 <summary>Ice Station Z</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000199700.txt" rel="nofollow">Ice Station Z (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001BEA00.txt" rel="nofollow">Ice Station Z (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000190300.txt" rel="nofollow">Ice Station Z (USA)</a><br>
+- [Ice Station Z ![EUR]](../blob/master/db/0004000000199700.txt)
+- [Ice Station Z ![JPN]](../blob/master/db/00040000001BEA00.txt)
+- [Ice Station Z ![USA]](../blob/master/db/0004000000190300.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000112B00.txt" rel="nofollow">Inazuma Eleven (USA)</a><br>
+- [Inazuma Eleven ![USA]](../blob/master/db/0004000000112B00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven 1･2･3!! Endou Mamoru Densetsu</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000BB800.txt" rel="nofollow">Inazuma Eleven 1･2･3!! Endou Mamoru Densetsu (JPN)</a><br>
+- [Inazuma Eleven 1･2･3!! Endou Mamoru Densetsu ![JPN]](../blob/master/db/00040000000BB800.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven 3 - Bomb Blast</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7B00.txt" rel="nofollow">Inazuma Eleven 3 - Bomb Blast (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7C00.txt" rel="nofollow">Inazuma Eleven 3 - Bomb Blast (EUR)</a><br>
+- [Inazuma Eleven 3 - Bomb Blast ![EUR]](../blob/master/db/00040000000F7B00.txt)
+- [Inazuma Eleven 3 - Bomb Blast ![EUR]](../blob/master/db/00040000000F7C00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven 3 - Lightning Bolt</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7D00.txt" rel="nofollow">Inazuma Eleven 3 - Lightning Bolt (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7E00.txt" rel="nofollow">Inazuma Eleven 3 - Lightning Bolt (EUR)</a><br>
+- [Inazuma Eleven 3 - Lightning Bolt ![EUR]](../blob/master/db/00040000000F7D00.txt)
+- [Inazuma Eleven 3 - Lightning Bolt ![EUR]](../blob/master/db/00040000000F7E00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven 3 - Team Ogre Attacks!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7F00.txt" rel="nofollow">Inazuma Eleven 3 - Team Ogre Attacks! (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F8000.txt" rel="nofollow">Inazuma Eleven 3 - Team Ogre Attacks! (EUR)</a><br>
+- [Inazuma Eleven 3 - Team Ogre Attacks! ![EUR]](../blob/master/db/00040000000F7F00.txt)
+- [Inazuma Eleven 3 - Team Ogre Attacks! ![EUR]](../blob/master/db/00040000000F8000.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go - Chrono Stones - Thunderflash</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000136D00.txt" rel="nofollow">Inazuma Eleven Go - Chrono Stones - Thunderflash (EUR)</a><br>
+- [Inazuma Eleven Go - Chrono Stones - Thunderflash ![EUR]](../blob/master/db/0004000000136D00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go - Chrono Stones - Wildfire</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000136C00.txt" rel="nofollow">Inazuma Eleven Go - Chrono Stones - Wildfire (EUR)</a><br>
+- [Inazuma Eleven Go - Chrono Stones - Wildfire ![EUR]](../blob/master/db/0004000000136C00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go - Dark</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006D300.txt" rel="nofollow">Inazuma Eleven Go - Dark (JPN)</a><br>
+- [Inazuma Eleven Go - Dark ![JPN]](../blob/master/db/000400000006D300.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go - Light</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000112F00.txt" rel="nofollow">Inazuma Eleven Go - Light (EUR)</a><br>
+- [Inazuma Eleven Go - Light ![EUR]](../blob/master/db/0004000000112F00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go - Shadow</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000113000.txt" rel="nofollow">Inazuma Eleven Go - Shadow (EUR)</a><br>
+- [Inazuma Eleven Go - Shadow ![EUR]](../blob/master/db/0004000000113000.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go - Shine</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006D400.txt" rel="nofollow">Inazuma Eleven Go - Shine (JPN)</a><br>
+- [Inazuma Eleven Go - Shine ![JPN]](../blob/master/db/000400000006D400.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go 2 - Chrono Stone - Neppuu</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A1B00.txt" rel="nofollow">Inazuma Eleven Go 2 - Chrono Stone - Neppuu (JPN)</a><br>
+- [Inazuma Eleven Go 2 - Chrono Stone - Neppuu ![JPN]](../blob/master/db/00040000000A1B00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go 2 - Chrono Stone - Raimei</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A1C00.txt" rel="nofollow">Inazuma Eleven Go 2 - Chrono Stone - Raimei (JPN)</a><br>
+- [Inazuma Eleven Go 2 - Chrono Stone - Raimei ![JPN]](../blob/master/db/00040000000A1C00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go Galaxy - Big Bang</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010BA00.txt" rel="nofollow">Inazuma Eleven Go Galaxy - Big Bang (JPN)</a><br>
+- [Inazuma Eleven Go Galaxy - Big Bang ![JPN]](../blob/master/db/000400000010BA00.txt)
 
 </details>
 
 <details>
 <summary>Inazuma Eleven Go Galaxy - Supernova</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010BB00.txt" rel="nofollow">Inazuma Eleven Go Galaxy - Supernova (JPN)</a><br>
+- [Inazuma Eleven Go Galaxy - Supernova ![JPN]](../blob/master/db/000400000010BB00.txt)
 
 </details>
 
 <details>
 <summary>IronFall - Invasion</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015B100.txt" rel="nofollow">IronFall - Invasion (EUR)</a><br>
+- [IronFall - Invasion ![EUR]](../blob/master/db/000400000015B100.txt)
 
 </details>
 
@@ -1072,35 +1066,35 @@
 <details>
 <summary>Jet Dog</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000161D00.txt" rel="nofollow">Jet Dog (EUR)</a><br>
+- [Jet Dog ![EUR]](../blob/master/db/0004000000161D00.txt)
 
 </details>
 
 <details>
 <summary>Johnny HotShot</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B7A00.txt" rel="nofollow">Johnny HotShot (USA)</a><br>
+- [Johnny HotShot ![USA]](../blob/master/db/00040000000B7A00.txt)
 
 </details>
 
 <details>
 <summary>Johnny Kung Fu</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000090000.txt" rel="nofollow">Johnny Kung Fu (USA)</a><br>
+- [Johnny Kung Fu ![USA]](../blob/master/db/0004000000090000.txt)
 
 </details>
 
 <details>
 <summary>Journey to Kreisia</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019E100.txt" rel="nofollow">Journey to Kreisia (USA)</a><br>
+- [Journey to Kreisia ![USA]](../blob/master/db/000400000019E100.txt)
 
 </details>
 
 <details>
 <summary>Justice Chronicles</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000188200.txt" rel="nofollow">Justice Chronicles (EUR)</a><br>
+- [Justice Chronicles ![EUR]](../blob/master/db/0004000000188200.txt)
 
 </details>
 
@@ -1109,80 +1103,80 @@
 <details>
 <summary>Ken to Mahou to Gakuen Mono. 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004D800.txt" rel="nofollow">Ken to Mahou to Gakuen Mono. 3D (JPN)</a><br>
+- [Ken to Mahou to Gakuen Mono. 3D ![JPN]](../blob/master/db/000400000004D800.txt)
 
 </details>
 
 <details>
 <summary>Kenka Banchou 6 - Soul & Blood</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F4F00.txt" rel="nofollow">Kenka Banchou 6 - Soul & Blood (JPN)</a><br>
+- [Kenka Banchou 6 - Soul & Blood ![JPN]](../blob/master/db/00040000000F4F00.txt)
 
 </details>
 
 <details>
 <summary>Kid Icarus - Uprising</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030200.txt" rel="nofollow">Kid Icarus - Uprising (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030100.txt" rel="nofollow">Kid Icarus - Uprising (USA)</a><br>
+- [Kid Icarus - Uprising ![EUR]](../blob/master/db/0004000000030200.txt)
+- [Kid Icarus - Uprising ![USA]](../blob/master/db/0004000000030100.txt)
 
 </details>
 
 <details>
 <summary>Kingdom Hearts 3D - Dream Drop Distance</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000095500.txt" rel="nofollow">Kingdom Hearts 3D - Dream Drop Distance (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004EE00.txt" rel="nofollow">Kingdom Hearts 3D - Dream Drop Distance (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008D300.txt" rel="nofollow">Kingdom Hearts 3D - Dream Drop Distance (USA)</a><br>
+- [Kingdom Hearts 3D - Dream Drop Distance ![EUR]](../blob/master/db/0004000000095500.txt)
+- [Kingdom Hearts 3D - Dream Drop Distance ![JPN]](../blob/master/db/000400000004EE00.txt)
+- [Kingdom Hearts 3D - Dream Drop Distance ![USA]](../blob/master/db/000400000008D300.txt)
 
 </details>
 
 <details>
 <summary>Kirby - Planet Robobot</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000183600.txt" rel="nofollow">Kirby - Planet Robobot (GLO)</a><br>
+- [Kirby - Planet Robobot ![GLO]](../blob/master/db/0004000000183600.txt)
 
 </details>
 
 <details>
 <summary>Kirby - Triple Deluxe</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010BF00.txt" rel="nofollow">Kirby - Triple Deluxe (USA)</a><br>
+- [Kirby - Triple Deluxe ![USA]](../blob/master/db/000400000010BF00.txt)
 
 </details>
 
 <details>
 <summary>Kirby Fighters Deluxe</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000147E00.txt" rel="nofollow">Kirby Fighters Deluxe (USA)</a><br>
+- [Kirby Fighters Deluxe ![USA]](../blob/master/db/0004000000147E00.txt)
 
 </details>
 
 <details>
 <summary>Kirby’s Extra Epic Yarn</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1200.txt" rel="nofollow">Kirby’s Extra Epic Yarn (JPN)</a><br>
+- [Kirby’s Extra Epic Yarn ![JPN]](../blob/master/db/00040000001D1200.txt)
 
 </details>
 
 <details>
 <summary>Kirby's Dream Land</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000041700.txt" rel="nofollow">Kirby's Dream Land (GB VC) (USA)</a><br>
+- [Kirby's Dream Land (GB VC) ![USA]](../blob/master/db/0004000000041700.txt)
 
 </details>
 
 <details>
 <summary>Kirby's Dream Land 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007DB00.txt" rel="nofollow">Kirby's Dream Land 2 (GB VC) (USA)</a><br>
+- [Kirby's Dream Land 2 (GB VC) ![USA]](../blob/master/db/000400000007DB00.txt)
 
 </details>
 
 <details>
 <summary>Kung Fu</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000200600.txt" rel="nofollow">Kung Fu (NES Inject) (USA)</a><br>
+- [Kung Fu (NES Inject) ![USA]](../blob/master/db/0004000000200600.txt)
 
 </details>
 
@@ -1191,191 +1185,191 @@
 <details>
 <summary>Labyrinth no Kanata</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000065C00.txt" rel="nofollow">Labyrinth no Kanata (JPN)</a><br>
+- [Labyrinth no Kanata ![JPN]](../blob/master/db/0004000000065C00.txt)
 
 </details>
 
 <details>
 <summary>Langrisser Re-Incarnation -Tensei-</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000187F00.txt" rel="nofollow">Langrisser Re-Incarnation -Tensei- (USA)</a><br>
+- [Langrisser Re-Incarnation -Tensei- ![USA]](../blob/master/db/0004000000187F00.txt)
 
 </details>
 
 <details>
 <summary>LBX - Little Battlers eXperience</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000168C00.txt" rel="nofollow">LBX - Little Battlers eXperience (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000147200.txt" rel="nofollow">LBX - Little Battlers eXperience (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000147100.txt" rel="nofollow">LBX - Little Battlers eXperience (USA)</a><br>
+- [LBX - Little Battlers eXperience ![EUR]](../blob/master/db/0004000000168C00.txt)
+- [LBX - Little Battlers eXperience ![EUR]](../blob/master/db/0004000000147200.txt)
+- [LBX - Little Battlers eXperience ![USA]](../blob/master/db/0004000000147100.txt)
 
 </details>
 
 <details>
 <summary>League of Heroes</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D6800.txt" rel="nofollow">League of Heroes (USA)</a><br>
+- [League of Heroes ![USA]](../blob/master/db/00040000000D6800.txt)
 
 </details>
 
 <details>
 <summary>LEGO Batman 2 - DC Super Heroes</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005A400.txt" rel="nofollow">LEGO Batman 2 - DC Super Heroes (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000098500.txt" rel="nofollow">LEGO Batman 2 - DC Super Heroes (FRA)</a><br>
+- [LEGO Batman 2 - DC Super Heroes ![EUR]](../blob/master/db/000400000005A400.txt)
+- [LEGO Batman 2 - DC Super Heroes ![FRA]](../blob/master/db/0004000000098500.txt)
 
 </details>
 
 <details>
 <summary>LEGO Batman 3 - Beyond Gotham</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011DD00.txt" rel="nofollow">LEGO Batman 3 - Beyond Gotham (USA)</a><br>
+- [LEGO Batman 3 - Beyond Gotham ![USA]](../blob/master/db/000400000011DD00.txt)
 
 </details>
 
 <details>
 <summary>LEGO City Undercover - The Chase Begins</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AD600.txt" rel="nofollow">LEGO City Undercover - The Chase Begins (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AD500.txt" rel="nofollow">LEGO City Undercover - The Chase Begins (USA)</a><br>
+- [LEGO City Undercover - The Chase Begins ![EUR]](../blob/master/db/00040000000AD600.txt)
+- [LEGO City Undercover - The Chase Begins ![USA]](../blob/master/db/00040000000AD500.txt)
 
 </details>
 
 <details>
 <summary>LEGO Friends</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000E8300.txt" rel="nofollow">LEGO Friends (EUR)</a><br>
+- [LEGO Friends ![EUR]](../blob/master/db/00040000000E8300.txt)
 
 </details>
 
 <details>
 <summary>LEGO Harry Potter - Years 5-7</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000049200.txt" rel="nofollow">LEGO Harry Potter - Years 5-7 (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004A400.txt" rel="nofollow">LEGO Harry Potter - Years 5-7 (USA)</a><br>
+- [LEGO Harry Potter - Years 5-7 ![EUR]](../blob/master/db/0004000000049200.txt)
+- [LEGO Harry Potter - Years 5-7 ![USA]](../blob/master/db/000400000004A400.txt)
 
 </details>
 
 <details>
 <summary>LEGO Jurassic World</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000159900.txt" rel="nofollow">LEGO Jurassic World (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015B000.txt" rel="nofollow">LEGO Jurassic World (USA)</a><br>
+- [LEGO Jurassic World ![EUR]](../blob/master/db/0004000000159900.txt)
+- [LEGO Jurassic World ![USA]](../blob/master/db/000400000015B000.txt)
 
 </details>
 
 <details>
 <summary>LEGO Legends of Chima - Laval's Journey</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AF800.txt" rel="nofollow">LEGO Legends of Chima - Laval's Journey (USA)</a><br>
+- [LEGO Legends of Chima - Laval's Journey ![USA]](../blob/master/db/00040000000AF800.txt)
 
 </details>
 
 <details>
 <summary>LEGO Marvel Avengers</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000168000.txt" rel="nofollow">LEGO Marvel Avengers (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000168200.txt" rel="nofollow">LEGO Marvel Avengers (GER)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000168500.txt" rel="nofollow">LEGO Marvel Avengers (USA)</a><br>
+- [LEGO Marvel Avengers ![EUR]](../blob/master/db/0004000000168000.txt)
+- [LEGO Marvel Avengers ![GER]](../blob/master/db/0004000000168200.txt)
+- [LEGO Marvel Avengers ![USA]](../blob/master/db/0004000000168500.txt)
 
 </details>
 
 <details>
 <summary>LEGO Marvel Super Heroes - Universe in Peril</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D1500.txt" rel="nofollow">LEGO Marvel Super Heroes - Universe in Peril (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F5B00.txt" rel="nofollow">LEGO Marvel Super Heroes - Universe in Peril (FRA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F5D00.txt" rel="nofollow">LEGO Marvel Super Heroes - Universe in Peril (GER)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015A900.txt" rel="nofollow">LEGO Marvel Super Heroes - Universe in Peril (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D2000.txt" rel="nofollow">LEGO Marvel Super Heroes - Universe in Peril (USA)</a><br>
+- [LEGO Marvel Super Heroes - Universe in Peril ![EUR]](../blob/master/db/00040000000D1500.txt)
+- [LEGO Marvel Super Heroes - Universe in Peril ![FRA]](../blob/master/db/00040000000F5B00.txt)
+- [LEGO Marvel Super Heroes - Universe in Peril ![GER]](../blob/master/db/00040000000F5D00.txt)
+- [LEGO Marvel Super Heroes - Universe in Peril ![JPN]](../blob/master/db/000400000015A900.txt)
+- [LEGO Marvel Super Heroes - Universe in Peril ![USA]](../blob/master/db/00040000000D2000.txt)
 
 </details>
 
 <details>
 <summary>LEGO Ninjago - Nindroids</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000118C00.txt" rel="nofollow">LEGO Ninjago - Nindroids (USA)</a><br>
+- [LEGO Ninjago - Nindroids ![USA]](../blob/master/db/0004000000118C00.txt)
 
 </details>
 
 <details>
 <summary>LEGO Ninjago - Shadow of Ronin</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014EB00.txt" rel="nofollow">LEGO Ninjago - Shadow of Ronin (USA)</a><br>
+- [LEGO Ninjago - Shadow of Ronin ![USA]](../blob/master/db/000400000014EB00.txt)
 
 </details>
 
 <details>
 <summary>LEGO Pirates of The Caribbean - The Video Game</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000037400.txt" rel="nofollow">LEGO Pirates of The Caribbean - The Video Game (USA)</a><br>
+- [LEGO Pirates of The Caribbean - The Video Game ![USA]](../blob/master/db/0004000000037400.txt)
 
 </details>
 
 <details>
 <summary>LEGO Star Wars - The Force Awakens</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017F900.txt" rel="nofollow">LEGO Star Wars - The Force Awakens (USA)</a><br>
+- [LEGO Star Wars - The Force Awakens ![USA]](../blob/master/db/000400000017F900.txt)
 
 </details>
 
 <details>
 <summary>LEGO Star Wars III - The Clone Wars</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000035400.txt" rel="nofollow">LEGO Star Wars III - The Clone Wars (USA)</a><br>
+- [LEGO Star Wars III - The Clone Wars ![USA]](../blob/master/db/0004000000035400.txt)
 
 </details>
 
 <details>
 <summary>LEGO The Hobbit</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011B800.txt" rel="nofollow">LEGO The Hobbit (USA)</a><br>
+- [LEGO The Hobbit ![USA]](../blob/master/db/000400000011B800.txt)
 
 </details>
 
 <details>
 <summary>LEGO The Lord of the Rings</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B5000.txt" rel="nofollow">LEGO The Lord of the Rings (FRA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B5100.txt" rel="nofollow">LEGO The Lord of the Rings (GER)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007A900.txt" rel="nofollow">LEGO The Lord of the Rings (USA)</a><br>
+- [LEGO The Lord of the Rings ![FRA]](../blob/master/db/00040000000B5000.txt)
+- [LEGO The Lord of the Rings ![GER]](../blob/master/db/00040000000B5100.txt)
+- [LEGO The Lord of the Rings ![USA]](../blob/master/db/000400000007A900.txt)
 
 </details>
 
 <details>
 <summary>Lord of Magna - Maiden Heaven</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000164300.txt" rel="nofollow">Lord of Magna - Maiden Heaven (USA)</a><br>
+- [Lord of Magna - Maiden Heaven ![USA]](../blob/master/db/0004000000164300.txt)
 
 </details>
 
 <details>
 <summary>Lost Heroes</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000090E00.txt" rel="nofollow">Lost Heroes (JPN)</a><br>
+- [Lost Heroes ![JPN]](../blob/master/db/0004000000090E00.txt)
 
 </details>
 
 <details>
 <summary>Lost Heroes 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000134300.txt" rel="nofollow">Lost Heroes 2 (JPN)</a><br>
+- [Lost Heroes 2 ![JPN]](../blob/master/db/0004000000134300.txt)
 
 </details>
 
 <details>
 <summary>Lufia - The Legend Returns</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011AA00.txt" rel="nofollow">Lufia - The Legend Returns (GBC VC) (USA)</a><br>
+- [Lufia - The Legend Returns (GBC VC) ![USA]](../blob/master/db/000400000011AA00.txt)
 
 </details>
 
 <details>
 <summary>Luigis Mansion - Dark Moon</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000076500.txt" rel="nofollow">Luigis Mansion - Dark Moon (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000076400.txt" rel="nofollow">Luigis Mansion - Dark Moon (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000055F00.txt" rel="nofollow">Luigis Mansion - Dark Moon (USA)</a><br>
+- [Luigis Mansion - Dark Moon ![EUR]](../blob/master/db/0004000000076500.txt)
+- [Luigis Mansion - Dark Moon ![JPN]](../blob/master/db/0004000000076400.txt)
+- [Luigis Mansion - Dark Moon ![USA]](../blob/master/db/0004000000055F00.txt)
 
 </details>
 
@@ -1384,380 +1378,380 @@
 <details>
 <summary>Magi - Aratanaru Sekai</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000112800.txt" rel="nofollow">Magi - Aratanaru Sekai (JPN)</a><br>
+- [Magi - Aratanaru Sekai ![JPN]](../blob/master/db/0004000000112800.txt)
 
 </details>
 
 <details>
 <summary>MapleStory - The Girls Fate</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000E6000.txt" rel="nofollow">MapleStory - The Girls Fate (KOR)</a><br>
+- [MapleStory - The Girls Fate ![KOR]](../blob/master/db/00040000000E6000.txt)
 
 </details>
 
 <details>
 <summary>MapleStory - Unmei No Shoujo</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000111600.txt" rel="nofollow">MapleStory - Unmei No Shoujo (JPN)</a><br>
+- [MapleStory - Unmei No Shoujo ![JPN]](../blob/master/db/0004000000111600.txt)
 
 </details>
 
 <details>
 <summary>Mario & Luigi - Bowser's Inside Story + Bowser Jr.'s Journey</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1500.txt" rel="nofollow">Mario & Luigi - Bowser's Inside Story + Bowser Jr.'s Journey (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CA900.txt" rel="nofollow">Mario & Luigi - Bowser's Inside Story + Bowser Jr.'s Journey (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1400.txt" rel="nofollow">Mario & Luigi - Bowser's Inside Story + Bowser Jr.'s Journey (USA)</a><br>
+- [Mario & Luigi - Bowser's Inside Story + Bowser Jr.'s Journey ![EUR]](../blob/master/db/00040000001D1500.txt)
+- [Mario & Luigi - Bowser's Inside Story + Bowser Jr.'s Journey ![JPN]](../blob/master/db/00040000001CA900.txt)
+- [Mario & Luigi - Bowser's Inside Story + Bowser Jr.'s Journey ![USA]](../blob/master/db/00040000001D1400.txt)
 
 </details>
 
 <details>
 <summary>Mario & Luigi - Dream Team</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D9000.txt" rel="nofollow">Mario & Luigi - Dream Team (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000E000D9000.txt" rel="nofollow">Mario & Luigi - Dream Team (Update 1.1) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D5A00.txt" rel="nofollow">Mario & Luigi - Dream Team (USA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000E000D5A00.txt" rel="nofollow">Mario & Luigi - Dream Team (Update 1.1) (USA)</a><br>
+- [Mario & Luigi - Dream Team ![EUR]](../blob/master/db/00040000000D9000.txt)
+- [Mario & Luigi - Dream Team (Update 1.1) ![EUR]](../blob/master/db/0004000E000D9000.txt)
+- [Mario & Luigi - Dream Team ![USA]](../blob/master/db/00040000000D5A00.txt)
+- [Mario & Luigi - Dream Team (Update 1.1) ![USA]](../blob/master/db/0004000E000D5A00.txt)
 
 </details>
 
 <details>
 <summary>Mario & Luigi - Paper Jam Bros.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132800.txt" rel="nofollow">Mario & Luigi - Paper Jam Bros. (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132700.txt" rel="nofollow">Mario & Luigi - Paper Jam Bros. (USA)</a><br>
+- [Mario & Luigi - Paper Jam Bros. ![EUR]](../blob/master/db/0004000000132800.txt)
+- [Mario & Luigi - Paper Jam Bros. ![USA]](../blob/master/db/0004000000132700.txt)
 
 </details>
 
 <details>
 <summary>Mario & Luigi - Superstar Saga + Bowser's Minions</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B9000.txt" rel="nofollow">Mario & Luigi - Superstar Saga + Bowser's Minions (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B8F00.txt" rel="nofollow">Mario & Luigi - Superstar Saga + Bowser's Minions (USA)</a><br>
+- [Mario & Luigi - Superstar Saga + Bowser's Minions ![EUR]](../blob/master/db/00040000001B9000.txt)
+- [Mario & Luigi - Superstar Saga + Bowser's Minions ![USA]](../blob/master/db/00040000001B8F00.txt)
 
 </details>
 
 <details>
 <summary>Mario & Sonic at the London 2012 Olympic Games</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054900.txt" rel="nofollow">Mario & Sonic at the London 2012 Olympic Games (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000032500.txt" rel="nofollow">Mario & Sonic at the London 2012 Olympic Games (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054800.txt" rel="nofollow">Mario & Sonic at the London 2012 Olympic Games (USA)</a><br>
+- [Mario & Sonic at the London 2012 Olympic Games ![EUR]](../blob/master/db/0004000000054900.txt)
+- [Mario & Sonic at the London 2012 Olympic Games ![JPN]](../blob/master/db/0004000000032500.txt)
+- [Mario & Sonic at the London 2012 Olympic Games ![USA]](../blob/master/db/0004000000054800.txt)
 
 </details>
 
 <details>
 <summary>Mario & Sonic at the Rio 2016 Olympic Games</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017E300.txt" rel="nofollow">Mario & Sonic at the Rio 2016 Olympic Games (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014A400.txt" rel="nofollow">Mario & Sonic at the Rio 2016 Olympic Games (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017E200.txt" rel="nofollow">Mario & Sonic at the Rio 2016 Olympic Games (USA)</a><br>
+- [Mario & Sonic at the Rio 2016 Olympic Games ![EUR]](../blob/master/db/000400000017E300.txt)
+- [Mario & Sonic at the Rio 2016 Olympic Games ![JPN]](../blob/master/db/000400000014A400.txt)
+- [Mario & Sonic at the Rio 2016 Olympic Games ![USA]](../blob/master/db/000400000017E200.txt)
 
 </details>
 
 <details>
 <summary>Mario Bros</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000BD000.txt" rel="nofollow">Mario Bros (NES VC) (USA)</a><br>
+- [Mario Bros (NES VC) ![USA]](../blob/master/db/00040000000BD000.txt)
 
 </details>
 
 <details>
 <summary>Mario Golf - World Tour</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DCE00.txt" rel="nofollow">Mario Golf - World Tour (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A5300.txt" rel="nofollow">Mario Golf - World Tour (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DCD00.txt" rel="nofollow">Mario Golf - World Tour (USA)</a><br>
+- [Mario Golf - World Tour ![EUR]](../blob/master/db/00040000000DCE00.txt)
+- [Mario Golf - World Tour ![JPN]](../blob/master/db/00040000000A5300.txt)
+- [Mario Golf - World Tour ![USA]](../blob/master/db/00040000000DCD00.txt)
 
 </details>
 
 <details>
 <summary>Mario Kart 7</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030700.txt" rel="nofollow">Mario Kart 7 (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000E00030700.txt" rel="nofollow">Mario Kart 7 (Update 1.1) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030600.txt" rel="nofollow">Mario Kart 7 (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008B400.txt" rel="nofollow">Mario Kart 7 (TWN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030800.txt" rel="nofollow">Mario Kart 7 (USA)</a><br>
+- [Mario Kart 7 ![EUR]](../blob/master/db/0004000000030700.txt)
+- [Mario Kart 7 (Update 1.1) ![EUR]](../blob/master/db/0004000E00030700.txt)
+- [Mario Kart 7 ![JPN]](../blob/master/db/0004000000030600.txt)
+- [Mario Kart 7 ![TWN]](../blob/master/db/000400000008B400.txt)
+- [Mario Kart 7 ![USA]](../blob/master/db/0004000000030800.txt)
 
 </details>
 
 <details>
 <summary>Mario Party - Island Tour</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F8200.txt" rel="nofollow">Mario Party - Island Tour (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F8100.txt" rel="nofollow">Mario Party - Island Tour (USA)</a><br>
+- [Mario Party - Island Tour ![EUR]](../blob/master/db/00040000000F8200.txt)
+- [Mario Party - Island Tour ![USA]](../blob/master/db/00040000000F8100.txt)
 
 </details>
 
 <details>
 <summary>Mario Party - Star Rush</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019BD00.txt" rel="nofollow">Mario Party - Star Rush (USA)</a><br>
+- [Mario Party - Star Rush ![USA]](../blob/master/db/000400000019BD00.txt)
 
 </details>
 
 <details>
 <summary>Mario Sports Superstars</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000188D00.txt" rel="nofollow">Mario Sports Superstars (EUR)</a><br>
+- [Mario Sports Superstars ![EUR]](../blob/master/db/0004000000188D00.txt)
 
 </details>
 
 <details>
 <summary>Mario Tennis Open</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007C800.txt" rel="nofollow">Mario Tennis Open (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000064D00.txt" rel="nofollow">Mario Tennis Open (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B9100.txt" rel="nofollow">Mario Tennis Open (TWN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007C700.txt" rel="nofollow">Mario Tennis Open (USA)</a><br>
+- [Mario Tennis Open ![EUR]](../blob/master/db/000400000007C800.txt)
+- [Mario Tennis Open ![JPN]](../blob/master/db/0004000000064D00.txt)
+- [Mario Tennis Open ![TWN]](../blob/master/db/00040000000B9100.txt)
+- [Mario Tennis Open ![USA]](../blob/master/db/000400000007C700.txt)
 
 </details>
 
 <details>
 <summary>Mario vs. Donkey Kong - Tipping Stars</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012C800.txt" rel="nofollow">Mario vs. Donkey Kong - Tipping Stars (USA)</a><br>
+- [Mario vs. Donkey Kong - Tipping Stars ![USA]](../blob/master/db/000400000012C800.txt)
 
 </details>
 
 <details>
 <summary>Medarot 7 - Kabuto Ver.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000065B00.txt" rel="nofollow">Medarot 7 - Kabuto Ver. (JPN)</a><br>
+- [Medarot 7 - Kabuto Ver. ![JPN]](../blob/master/db/0004000000065B00.txt)
 
 </details>
 
 <details>
 <summary>Medarot 7 - Kuwagata Ver.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000065A00.txt" rel="nofollow">Medarot 7 - Kuwagata Ver. (JPN)</a><br>
+- [Medarot 7 - Kuwagata Ver. ![JPN]](../blob/master/db/0004000000065A00.txt)
 
 </details>
 
 <details>
 <summary>Medarot 8 - Kabuto Ver.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000113300.txt" rel="nofollow">Medarot 8 - Kabuto Ver. (JPN)</a><br>
+- [Medarot 8 - Kabuto Ver. ![JPN]](../blob/master/db/0004000000113300.txt)
 
 </details>
 
 <details>
 <summary>Medarot 8 - Kuwagata Ver.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000113400.txt" rel="nofollow">Medarot 8 - Kuwagata Ver. (JPN)</a><br>
+- [Medarot 8 - Kuwagata Ver. ![JPN]](../blob/master/db/0004000000113400.txt)
 
 </details>
 
 <details>
 <summary>Medarot Dual - Kabuto Ver.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009EF00.txt" rel="nofollow">Medarot Dual - Kabuto Ver. (JPN)</a><br>
+- [Medarot Dual - Kabuto Ver. ![JPN]](../blob/master/db/000400000009EF00.txt)
 
 </details>
 
 <details>
 <summary>Medarot Dual - Kuwagata Ver.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009F000.txt" rel="nofollow">Medarot Dual - Kuwagata Ver. (JPN)</a><br>
+- [Medarot Dual - Kuwagata Ver. ![JPN]](../blob/master/db/000400000009F000.txt)
 
 </details>
 
 <details>
 <summary>Mega Man - Dr. Wily's Revenge</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004F100.txt" rel="nofollow">Mega Man - Dr. Wily's Revenge (GB VC) (USA)</a><br>
+- [Mega Man - Dr. Wily's Revenge (GB VC) ![USA]](../blob/master/db/000400000004F100.txt)
 
 </details>
 
 <details>
 <summary>Mega Man II</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EF200.txt" rel="nofollow">Mega Man II (GB VC) (USA)</a><br>
+- [Mega Man II (GB VC) ![USA]](../blob/master/db/00040000000EF200.txt)
 
 </details>
 
 <details>
 <summary>Mega Man III</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EF500.txt" rel="nofollow">Mega Man III (GB VC) (USA)</a><br>
+- [Mega Man III (GB VC) ![USA]](../blob/master/db/00040000000EF500.txt)
 
 </details>
 
 <details>
 <summary>Mega Man IV</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EF800.txt" rel="nofollow">Mega Man IV (GB VC) (USA)</a><br>
+- [Mega Man IV (GB VC) ![USA]](../blob/master/db/00040000000EF800.txt)
 
 </details>
 
 <details>
 <summary>Mega Man Legacy Collection</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000175500.txt" rel="nofollow">Mega Man Legacy Collection (EUR)</a><br>
+- [Mega Man Legacy Collection ![EUR]](../blob/master/db/0004000000175500.txt)
 
 </details>
 
 <details>
 <summary>Mega Man VI</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A1600.txt" rel="nofollow">Mega Man VI (NES Inject) (USA)</a><br>
+- [Mega Man VI (NES Inject) ![USA]](../blob/master/db/00040000000A1600.txt)
 
 </details>
 
 <details>
 <summary>Metal Fight Beyblade - 4D x Zero-G Ultimate Tournament</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000104800.txt" rel="nofollow">Metal Fight Beyblade - 4D x Zero-G Ultimate Tournament (JPN)</a><br>
+- [Metal Fight Beyblade - 4D x Zero-G Ultimate Tournament ![JPN]](../blob/master/db/0004000000104800.txt)
 
 </details>
 
 <details>
 <summary>Metal Gear Solid - Snake Eater 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000082400.txt" rel="nofollow">Metal Gear Solid - Snake Eater 3D (EUR)</a><br>
+- [Metal Gear Solid - Snake Eater 3D ![EUR]](../blob/master/db/0004000000082400.txt)
 
 </details>
 
 <details>
 <summary>Metal Max 4 - Gekkou no Diva</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AFD00.txt" rel="nofollow">Metal Max 4 - Gekkou no Diva (JPN)</a><br>
+- [Metal Max 4 - Gekkou no Diva ![JPN]](../blob/master/db/00040000000AFD00.txt)
 
 </details>
 
 <details>
 <summary>Metroid - Samus Returns</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001BFB00.txt" rel="nofollow">Metroid - Samus Returns (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001BB200.txt" rel="nofollow">Metroid - Samus Returns (USA)</a><br>
+- [Metroid - Samus Returns ![EUR]](../blob/master/db/00040000001BFB00.txt)
+- [Metroid - Samus Returns ![USA]](../blob/master/db/00040000001BB200.txt)
 
 </details>
 
 <details>
 <summary>Metroid</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006EE00.txt" rel="nofollow">Metroid (NES VC) (USA)</a><br>
+- [Metroid (NES VC) ![USA]](../blob/master/db/000400000006EE00.txt)
 
 </details>
 
 <details>
 <summary>Metroid II - Return of Samus</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000050400.txt" rel="nofollow">Metroid II - Return of Samus (GB VC) (USA)</a><br>
+- [Metroid II - Return of Samus (GB VC) ![USA]](../blob/master/db/0004000000050400.txt)
 
 </details>
 
 <details>
 <summary>Mighty Final Fight</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F8600.txt" rel="nofollow">Mighty Final Fight (USA)</a><br>
+- [Mighty Final Fight ![USA]](../blob/master/db/00040000000F8600.txt)
 
 </details>
 
 <details>
 <summary>Mighty Gunvolt</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000165700.txt" rel="nofollow">Mighty Gunvolt (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014CD00.txt" rel="nofollow">Mighty Gunvolt (USA)</a><br>
+- [Mighty Gunvolt ![EUR]](../blob/master/db/0004000000165700.txt)
+- [Mighty Gunvolt ![USA]](../blob/master/db/000400000014CD00.txt)
 
 </details>
 
 <details>
 <summary>Mighty Gunvolt Burst</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C7700.txt" rel="nofollow">Mighty Gunvolt Burst (USA)</a><br>
+- [Mighty Gunvolt Burst ![USA]](../blob/master/db/00040000001C7700.txt)
 
 </details>
 
 <details>
 <summary>Mighty Switch Force!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000072700.txt" rel="nofollow">Mighty Switch Force! (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000066300.txt" rel="nofollow">Mighty Switch Force! (USA)</a><br>
+- [Mighty Switch Force! ![EUR]](../blob/master/db/0004000000072700.txt)
+- [Mighty Switch Force! ![USA]](../blob/master/db/0004000000066300.txt)
 
 </details>
 
 <details>
 <summary>Mighty Switch Force! 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C6B00.txt" rel="nofollow">Mighty Switch Force! 2 (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C2800.txt" rel="nofollow">Mighty Switch Force! 2 (USA)</a><br>
+- [Mighty Switch Force! 2 ![EUR]](../blob/master/db/00040000000C6B00.txt)
+- [Mighty Switch Force! 2 ![USA]](../blob/master/db/00040000000C2800.txt)
 
 </details>
 
 <details>
 <summary>Miitopia</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B4F00.txt" rel="nofollow">Miitopia (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000178800.txt" rel="nofollow">Miitopia (JPN)</a><br>
+- [Miitopia ![EUR]](../blob/master/db/00040000001B4F00.txt)
+- [Miitopia ![JPN]](../blob/master/db/0004000000178800.txt)
 
 </details>
 
 <details>
 <summary>Minna de Auto Race 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006AC00.txt" rel="nofollow">Minna de Auto Race 3D (JPN)</a><br>
+- [Minna de Auto Race 3D ![JPN]](../blob/master/db/000400000006AC00.txt)
 
 </details>
 
 <details>
 <summary>Monster Hunter 3 Ultimate</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B1D00.txt" rel="nofollow">Monster Hunter 3 Ultimate (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AE400.txt" rel="nofollow">Monster Hunter 3 Ultimate (USA)</a><br>
+- [Monster Hunter 3 Ultimate ![EUR]](../blob/master/db/00040000000B1D00.txt)
+- [Monster Hunter 3 Ultimate ![USA]](../blob/master/db/00040000000AE400.txt)
 
 </details>
 
 <details>
 <summary>Monster Hunter 4 Ultimate</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000126100.txt" rel="nofollow">Monster Hunter 4 Ultimate (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000126300.txt" rel="nofollow">Monster Hunter 4 Ultimate (USA)</a><br>
+- [Monster Hunter 4 Ultimate ![EUR]](../blob/master/db/0004000000126100.txt)
+- [Monster Hunter 4 Ultimate ![USA]](../blob/master/db/0004000000126300.txt)
 
 </details>
 
 <details>
 <summary>Monster Hunter Generations</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000185B00.txt" rel="nofollow">Monster Hunter Generations (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000187000.txt" rel="nofollow">Monster Hunter Generations (USA)</a><br>
+- [Monster Hunter Generations ![EUR]](../blob/master/db/0004000000185B00.txt)
+- [Monster Hunter Generations ![USA]](../blob/master/db/0004000000187000.txt)
 
 </details>
 
 <details>
 <summary>Monster Hunter Stories</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001BC600.txt" rel="nofollow">Monster Hunter Stories (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001BC500.txt" rel="nofollow">Monster Hunter Stories (USA)</a><br>
+- [Monster Hunter Stories ![EUR]](../blob/master/db/00040000001BC600.txt)
+- [Monster Hunter Stories ![USA]](../blob/master/db/00040000001BC500.txt)
 
 </details>
 
 <details>
 <summary>Monster Hunter X Cross</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000155400.txt" rel="nofollow">Monster Hunter X Cross (JPN)</a><br>
+- [Monster Hunter X Cross ![JPN]](../blob/master/db/0004000000155400.txt)
 
 </details>
 
 <details>
 <summary>Monster Hunter XX Double Cross</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000197100.txt" rel="nofollow">Monster Hunter XX Double Cross (JPN)</a><br>
+- [Monster Hunter XX Double Cross ![JPN]](../blob/master/db/0004000000197100.txt)
 
 </details>
 
 <details>
 <summary>Moon Chronicles</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012E700.txt" rel="nofollow">Moon Chronicles (USA)</a><br>
+- [Moon Chronicles ![USA]](../blob/master/db/000400000012E700.txt)
 
 </details>
 
 <details>
 <summary>Mushibugyo</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000E8700.txt" rel="nofollow">Mushibugyo (JPN)</a><br>
+- [Mushibugyo ![JPN]](../blob/master/db/00040000000E8700.txt)
 
 </details>
 
@@ -1766,132 +1760,132 @@
 <details>
 <summary>Nano Assault</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008D400.txt" rel="nofollow">Nano Assault (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000047B00.txt" rel="nofollow">Nano Assault (USA)</a><br>
+- [Nano Assault ![JPN]](../blob/master/db/000400000008D400.txt)
+- [Nano Assault ![USA]](../blob/master/db/0004000000047B00.txt)
 
 </details>
 
 <details>
 <summary>Nano Assault EX</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B9E00.txt" rel="nofollow">Nano Assault EX (USA)</a><br>
+- [Nano Assault EX ![USA]](../blob/master/db/00040000000B9E00.txt)
 
 </details>
 
 <details>
 <summary>Naruto - Powerful Shippuden</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C1F00.txt" rel="nofollow">Naruto - Powerful Shippuden (CHN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C4400.txt" rel="nofollow">Naruto - Powerful Shippuden (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AFE00.txt" rel="nofollow">Naruto - Powerful Shippuden (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000003CF00.txt" rel="nofollow">Naruto - Powerful Shippuden (USA)</a><br>
+- [Naruto - Powerful Shippuden ![CHN]](../blob/master/db/00040000000C1F00.txt)
+- [Naruto - Powerful Shippuden ![EUR]](../blob/master/db/00040000000C4400.txt)
+- [Naruto - Powerful Shippuden ![JPN]](../blob/master/db/00040000000AFE00.txt)
+- [Naruto - Powerful Shippuden ![USA]](../blob/master/db/000400000003CF00.txt)
 
 </details>
 
 <details>
 <summary>Naruto Shippuden - Shinobi Rittai Emaki! Saikyou Ninkai Kessen!!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000035B00.txt" rel="nofollow">Naruto Shippuden - Shinobi Rittai Emaki! Saikyou Ninkai Kessen!! (JPN)</a><br>
+- [Naruto Shippuden - Shinobi Rittai Emaki! Saikyou Ninkai Kessen!! ![JPN]](../blob/master/db/0004000000035B00.txt)
 
 </details>
 
 <details>
 <summary>Naruto Shippuden 3D - The New Era</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000045500.txt" rel="nofollow">Naruto Shippuden 3D - The New Era (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000044400.txt" rel="nofollow">Naruto Shippuden 3D - The New Era (FRA)</a><br>
+- [Naruto Shippuden 3D - The New Era ![EUR]](../blob/master/db/0004000000045500.txt)
+- [Naruto Shippuden 3D - The New Era ![FRA]](../blob/master/db/0004000000044400.txt)
 
 </details>
 
 <details>
 <summary>Nekketsu Kouha Kunio-Kun SP - Rantou Kyousoukyoku</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DC700.txt" rel="nofollow">Nekketsu Kouha Kunio-Kun SP - Rantou Kyousoukyoku (JPN)</a><br>
+- [Nekketsu Kouha Kunio-Kun SP - Rantou Kyousoukyoku ![JPN]](../blob/master/db/00040000000DC700.txt)
 
 </details>
 
 <details>
 <summary>Nekketsu Kouha Kunio-Kun Special</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005E300.txt" rel="nofollow">Nekketsu Kouha Kunio-Kun Special (JPN)</a><br>
+- [Nekketsu Kouha Kunio-Kun Special ![JPN]](../blob/master/db/000400000005E300.txt)
 
 </details>
 
 <details>
 <summary>Nekketsu Mahou Monogatari</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012B600.txt" rel="nofollow">Nekketsu Mahou Monogatari (JPN)</a><br>
+- [Nekketsu Mahou Monogatari ![JPN]](../blob/master/db/000400000012B600.txt)
 
 </details>
 
 <details>
 <summary>New Super Mario Bros. 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007AF00.txt" rel="nofollow">New Super Mario Bros. 2 (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000137E00.txt" rel="nofollow">New Super Mario Bros. 2 (Gold Edition) (USA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007AD00.txt" rel="nofollow">New Super Mario Bros. 2 (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B8A00.txt" rel="nofollow">New Super Mario Bros. 2 (TWN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007AE00.txt" rel="nofollow">New Super Mario Bros. 2 (USA)</a><br>
+- [New Super Mario Bros. 2 ![EUR]](../blob/master/db/000400000007AF00.txt)
+- [New Super Mario Bros. 2 (Gold Edition) ![USA]](../blob/master/db/0004000000137E00.txt)
+- [New Super Mario Bros. 2 ![JPN]](../blob/master/db/000400000007AD00.txt)
+- [New Super Mario Bros. 2 ![TWN]](../blob/master/db/00040000000B8A00.txt)
+- [New Super Mario Bros. 2 ![USA]](../blob/master/db/000400000007AE00.txt)
 
 </details>
 
 <details>
 <summary>Ninja Battle Heroes</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000013D200.txt" rel="nofollow">Ninja Battle Heroes (USA)</a><br>
+- [Ninja Battle Heroes ![USA]](../blob/master/db/000400000013D200.txt)
 
 </details>
 
 <details>
 <summary>Ninja Jajamaru-kun - Sakura-hime to Karyu no Himitsu</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D3F00.txt" rel="nofollow">Ninja Jajamaru-kun - Sakura-hime to Karyu no Himitsu (JPN)</a><br>
+- [Ninja Jajamaru-kun - Sakura-hime to Karyu no Himitsu ![JPN]](../blob/master/db/00040000000D3F00.txt)
 
 </details>
 
 <details>
 <summary>Nintendo Badge Arcade</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000153600.txt" rel="nofollow">Nintendo Badge Arcade (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000153500.txt" rel="nofollow">Nintendo Badge Arcade (USA)</a><br>
+- [Nintendo Badge Arcade ![EUR]](../blob/master/db/0004000000153600.txt)
+- [Nintendo Badge Arcade ![USA]](../blob/master/db/0004000000153500.txt)
 
 </details>
 
 <details>
 <summary>Nintendo Pocket Football Club</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000106200.txt" rel="nofollow">Nintendo Pocket Football Club (EUR)</a><br>
+- [Nintendo Pocket Football Club ![EUR]](../blob/master/db/0004000000106200.txt)
 
 </details>
 
 <details>
 <summary>Nintendo Presents - New Style Boutique 2 - Fashion Forward</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016A100.txt" rel="nofollow">Nintendo Presents - New Style Boutique 2 - Fashion Forward (EUR)</a><br>
+- [Nintendo Presents - New Style Boutique 2 - Fashion Forward ![EUR]](../blob/master/db/000400000016A100.txt)
 
 </details>
 
 <details>
 <summary>Nintendogs + Cats - French Bulldog & New Friends</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000031100.txt" rel="nofollow">Nintendogs + Cats - French Bulldog & New Friends (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000031200.txt" rel="nofollow">Nintendogs + Cats - French Bulldog & New Friends (USA)</a><br>
+- [Nintendogs + Cats - French Bulldog & New Friends ![EUR]](../blob/master/db/0004000000031100.txt)
+- [Nintendogs + Cats - French Bulldog & New Friends ![USA]](../blob/master/db/0004000000031200.txt)
 
 </details>
 
 <details>
 <summary>Nintendogs + Cats - Golden Retriever & New Friends</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030C00.txt" rel="nofollow">Nintendogs + Cats - Golden Retriever & New Friends (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030D00.txt" rel="nofollow">Nintendogs + Cats - Golden Retriever & New Friends (USA)</a><br>
+- [Nintendogs + Cats - Golden Retriever & New Friends ![EUR]](../blob/master/db/0004000000030C00.txt)
+- [Nintendogs + Cats - Golden Retriever & New Friends ![USA]](../blob/master/db/0004000000030D00.txt)
 
 </details>
 
 <details>
 <summary>Nintendogs + Cats - Toy Poodle & New Friends</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000031600.txt" rel="nofollow">Nintendogs + Cats - Toy Poodle & New Friends (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000031700.txt" rel="nofollow">Nintendogs + Cats - Toy Poodle & New Friends (USA)</a><br>
+- [Nintendogs + Cats - Toy Poodle & New Friends ![EUR]](../blob/master/db/0004000000031600.txt)
+- [Nintendogs + Cats - Toy Poodle & New Friends ![USA]](../blob/master/db/0004000000031700.txt)
 
 </details>
 
@@ -1900,47 +1894,47 @@
 <details>
 <summary>One Piece - Romance Dawn</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F8300.txt" rel="nofollow">One Piece - Romance Dawn (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DBC00.txt" rel="nofollow">One Piece - Romance Dawn (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000116A00.txt" rel="nofollow">One Piece - Romance Dawn (USA)</a><br>
+- [One Piece - Romance Dawn ![EUR]](../blob/master/db/00040000000F8300.txt)
+- [One Piece - Romance Dawn ![JPN]](../blob/master/db/00040000000DBC00.txt)
+- [One Piece - Romance Dawn ![USA]](../blob/master/db/0004000000116A00.txt)
 
 </details>
 
 <details>
 <summary>One Piece - Super Grand Battle X</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000144400.txt" rel="nofollow">One Piece - Super Grand Battle X (JPN)</a><br>
+- [One Piece - Super Grand Battle X ![JPN]](../blob/master/db/0004000000144400.txt)
 
 </details>
 
 <details>
 <summary>One Piece - Unlimited Cruise SP</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000073600.txt" rel="nofollow">One Piece - Unlimited Cruise SP (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000047E00.txt" rel="nofollow">One Piece - Unlimited Cruise SP (JPN)</a><br>
+- [One Piece - Unlimited Cruise SP ![EUR]](../blob/master/db/0004000000073600.txt)
+- [One Piece - Unlimited Cruise SP ![JPN]](../blob/master/db/0004000000047E00.txt)
 
 </details>
 
 <details>
 <summary>One Piece - Unlimited Cruise SP 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000093400.txt" rel="nofollow">One Piece - Unlimited Cruise SP 2 (EUR)</a><br>
+- [One Piece - Unlimited Cruise SP 2 ![EUR]](../blob/master/db/0004000000093400.txt)
 
 </details>
 
 <details>
 <summary>One Piece - Unlimited World Red</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000117E00.txt" rel="nofollow">One Piece - Unlimited World Red (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F5800.txt" rel="nofollow">One Piece - Unlimited World Red (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000123D00.txt" rel="nofollow">One Piece - Unlimited World Red (USA)</a><br>
+- [One Piece - Unlimited World Red ![EUR]](../blob/master/db/0004000000117E00.txt)
+- [One Piece - Unlimited World Red ![JPN]](../blob/master/db/00040000000F5800.txt)
+- [One Piece - Unlimited World Red ![USA]](../blob/master/db/0004000000123D00.txt)
 
 </details>
 
 <details>
 <summary>Outdoors Unleashed - Africa 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AE500.txt" rel="nofollow">Outdoors Unleashed - Africa 3D (USA)</a><br>
+- [Outdoors Unleashed - Africa 3D ![USA]](../blob/master/db/00040000000AE500.txt)
 
 </details>
 
@@ -1949,243 +1943,243 @@
 <details>
 <summary>Pac-Man Party 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005C900.txt" rel="nofollow">Pac-Man Party 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000056900.txt" rel="nofollow">Pac-Man Party 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000068B00.txt" rel="nofollow">Pac-Man Party 3D (USA)</a><br>
+- [Pac-Man Party 3D ![EUR]](../blob/master/db/000400000005C900.txt)
+- [Pac-Man Party 3D ![JPN]](../blob/master/db/0004000000056900.txt)
+- [Pac-Man Party 3D ![USA]](../blob/master/db/0004000000068B00.txt)
 
 </details>
 
 <details>
 <summary>Paper Mario - Sticker Star</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A5F00.txt" rel="nofollow">Paper Mario - Sticker Star (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C8100.txt" rel="nofollow">Paper Mario - Sticker Star (TWN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A5E00.txt" rel="nofollow">Paper Mario - Sticker Star (USA)</a><br>
+- [Paper Mario - Sticker Star ![EUR]](../blob/master/db/00040000000A5F00.txt)
+- [Paper Mario - Sticker Star ![TWN]](../blob/master/db/00040000000C8100.txt)
+- [Paper Mario - Sticker Star ![USA]](../blob/master/db/00040000000A5E00.txt)
 
 </details>
 
 <details>
 <summary>Persona Q - Shadow of the Labyrinth</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000149F00.txt" rel="nofollow">Persona Q - Shadow of the Labyrinth (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C3600.txt" rel="nofollow">Persona Q - Shadow of the Labyrinth (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000123400.txt" rel="nofollow">Persona Q - Shadow of the Labyrinth (USA)</a><br>
+- [Persona Q - Shadow of the Labyrinth ![EUR]](../blob/master/db/0004000000149F00.txt)
+- [Persona Q - Shadow of the Labyrinth ![JPN]](../blob/master/db/00040000000C3600.txt)
+- [Persona Q - Shadow of the Labyrinth ![USA]](../blob/master/db/0004000000123400.txt)
 
 </details>
 
 <details>
 <summary>PilotWings Resort</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000031C00.txt" rel="nofollow">PilotWings Resort (USA)</a><br>
+- [PilotWings Resort ![USA]](../blob/master/db/0004000000031C00.txt)
 
 </details>
 
 <details>
 <summary>Pinball Hall of Fame - The Williams Collection</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004E300.txt" rel="nofollow">Pinball Hall of Fame - The Williams Collection (EUR)</a><br>
+- [Pinball Hall of Fame - The Williams Collection ![EUR]](../blob/master/db/000400000004E300.txt)
 
 </details>
 
 <details>
 <summary>Pocket Soccer League - Calciobit</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000039B00.txt" rel="nofollow">Pocket Soccer League - Calciobit (JPN)</a><br>
+- [Pocket Soccer League - Calciobit ![JPN]](../blob/master/db/0004000000039B00.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Alpha Sapphire</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011C500.txt" rel="nofollow">Pokémon Alpha Sapphire (GLO)</a><br>
+- [Pokémon Alpha Sapphire ![GLO]](../blob/master/db/000400000011C500.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Blue</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000B000100.txt" rel="nofollow">Pokémon Blue (GB Inject) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000171100.txt" rel="nofollow">Pokémon Blue (GB VC) (GLO)</a><br>
+- [Pokémon Blue (GB Inject) ![EUR]](../blob/master/db/000400000B000100.txt)
+- [Pokémon Blue (GB VC) ![GLO]](../blob/master/db/0004000000171100.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Crystal</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000B000500.txt" rel="nofollow">Pokémon Crystal (GB Inject) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000172800.txt" rel="nofollow">Pokémon Crystal (GB VC) (GLO)</a><br>
+- [Pokémon Crystal (GB Inject) ![EUR]](../blob/master/db/000400000B000500.txt)
+- [Pokémon Crystal (GB VC) ![GLO]](../blob/master/db/0004000000172800.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Gold</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000B000300.txt" rel="nofollow">Pokémon Gold (GB Inject) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000172600.txt" rel="nofollow">Pokémon Gold (GB VC) (GLO)</a><br>
+- [Pokémon Gold (GB Inject) ![EUR]](../blob/master/db/000400000B000300.txt)
+- [Pokémon Gold (GB VC) ![GLO]](../blob/master/db/0004000000172600.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Moon</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000175E00.txt" rel="nofollow">Pokémon Moon (GLO)</a><br>
+- [Pokémon Moon ![GLO]](../blob/master/db/0004000000175E00.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Mystery Dungeon - Gates to Infinity</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000BA900.txt" rel="nofollow">Pokémon Mystery Dungeon - Gates to Infinity (EUR)</a><br>
+- [Pokémon Mystery Dungeon - Gates to Infinity ![EUR]](../blob/master/db/00040000000BA900.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Omega Ruby</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011C400.txt" rel="nofollow">Pokémon Omega Ruby (GLO)</a><br>
+- [Pokémon Omega Ruby ![GLO]](../blob/master/db/000400000011C400.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Picross</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017C100.txt" rel="nofollow">Pokémon Picross (USA)</a><br>
+- [Pokémon Picross ![USA]](../blob/master/db/000400000017C100.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Red</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000B000000.txt" rel="nofollow">Pokémon Red (GB Inject) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000171000.txt" rel="nofollow">Pokémon Red (GB VC) (GLO)</a><br>
+- [Pokémon Red (GB Inject) ![EUR]](../blob/master/db/000400000B000000.txt)
+- [Pokémon Red (GB VC) ![GLO]](../blob/master/db/0004000000171000.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Rumble World</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000185A00.txt" rel="nofollow">Pokémon Rumble World (EUR)</a><br>
+- [Pokémon Rumble World ![EUR]](../blob/master/db/0004000000185A00.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Silver</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000172700.txt" rel="nofollow">Pokémon Silver (GBC VC) (GLO)</a><br>
+- [Pokémon Silver (GBC VC) ![GLO]](../blob/master/db/0004000000172700.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Sun</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000164800.txt" rel="nofollow">Pokémon Sun (GLO)</a><br>
+- [Pokémon Sun ![GLO]](../blob/master/db/0004000000164800.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Super Mystery Dungeon</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000174400.txt" rel="nofollow">Pokémon Super Mystery Dungeon (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000174600.txt" rel="nofollow">Pokémon Super Mystery Dungeon (USA)</a><br>
+- [Pokémon Super Mystery Dungeon ![EUR]](../blob/master/db/0004000000174400.txt)
+- [Pokémon Super Mystery Dungeon ![USA]](../blob/master/db/0004000000174600.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Ultra Moon</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B5100.txt" rel="nofollow">Pokémon Ultra Moon (GLO)</a><br>
+- [Pokémon Ultra Moon ![GLO]](../blob/master/db/00040000001B5100.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Ultra Sun</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B5000.txt" rel="nofollow">Pokémon Ultra Sun (GLO)</a><br>
+- [Pokémon Ultra Sun ![GLO]](../blob/master/db/00040000001B5000.txt)
 
 </details>
 
 <details>
 <summary>Pokémon X</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000055D00.txt" rel="nofollow">Pokémon X (GLO)</a><br>
+- [Pokémon X ![GLO]](../blob/master/db/0004000000055D00.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Y</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000055E00.txt" rel="nofollow">Pokémon Y (GLO)</a><br>
+- [Pokémon Y ![GLO]](../blob/master/db/0004000000055E00.txt)
 
 </details>
 
 <details>
 <summary>Pokémon Yellow</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000B000200.txt" rel="nofollow">Pokémon Yellow (GBC Inject) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000171200.txt" rel="nofollow">Pokémon Yellow (GBC VC) (GLO)</a><br>
+- [Pokémon Yellow (GBC Inject) ![EUR]](../blob/master/db/000400000B000200.txt)
+- [Pokémon Yellow (GBC VC) ![GLO]](../blob/master/db/0004000000171200.txt)
 
 </details>
 
 <details>
 <summary>Poochy & Yoshi’s Woolly World</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A4100.txt" rel="nofollow">Poochy & Yoshi’s Woolly World (USA)</a><br>
+- [Poochy & Yoshi’s Woolly World ![USA]](../blob/master/db/00040000001A4100.txt)
 
 </details>
 
 <details>
 <summary>Pro Evolution Soccer 2013 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B0000.txt" rel="nofollow">Pro Evolution Soccer 2013 3D (EUR)</a><br>
+- [Pro Evolution Soccer 2013 3D ![EUR]](../blob/master/db/00040000000B0000.txt)
 
 </details>
 
 <details>
 <summary>Professor Layton and the Azran Legacy</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F3200.txt" rel="nofollow">Professor Layton and the Azran Legacy (FRA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F3100.txt" rel="nofollow">Professor Layton and the Azran Legacy (GER)</a><br>
+- [Professor Layton and the Azran Legacy ![FRA]](../blob/master/db/00040000000F3200.txt)
+- [Professor Layton and the Azran Legacy ![GER]](../blob/master/db/00040000000F3100.txt)
 
 </details>
 
 <details>
 <summary>Professor Layton and the Mask of Miracles</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A8800.txt" rel="nofollow">Professor Layton and the Mask of Miracles (FRA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A8700.txt" rel="nofollow">Professor Layton and the Mask of Miracles (GER)</a><br>
+- [Professor Layton and the Mask of Miracles ![FRA]](../blob/master/db/00040000000A8800.txt)
+- [Professor Layton and the Mask of Miracles ![GER]](../blob/master/db/00040000000A8700.txt)
 
 </details>
 
 <details>
 <summary>Professor Layton vs. Phoenix Wright - Ace Attorney</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000100500.txt" rel="nofollow">Professor Layton vs. Phoenix Wright - Ace Attorney (EUR)</a><br>
+- [Professor Layton vs. Phoenix Wright - Ace Attorney ![EUR]](../blob/master/db/0004000000100500.txt)
 
 </details>
 
 <details>
 <summary>Project X Zone</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000DD700.txt" rel="nofollow">Project X Zone (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000073900.txt" rel="nofollow">Project X Zone (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C6400.txt" rel="nofollow">Project X Zone (USA)</a><br>
+- [Project X Zone ![EUR]](../blob/master/db/00040000000DD700.txt)
+- [Project X Zone ![JPN]](../blob/master/db/0004000000073900.txt)
+- [Project X Zone ![USA]](../blob/master/db/00040000000C6400.txt)
 
 </details>
 
 <details>
 <summary>Project X Zone 2 - Brave New World</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000162000.txt" rel="nofollow">Project X Zone 2 - Brave New World (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014FB00.txt" rel="nofollow">Project X Zone 2 - Brave New World (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014FC00.txt" rel="nofollow">Project X Zone 2 - Brave New World (Original Game Sound Edition) (JPN)</a><br>
+- [Project X Zone 2 - Brave New World ![EUR]](../blob/master/db/0004000000162000.txt)
+- [Project X Zone 2 - Brave New World ![JPN]](../blob/master/db/000400000014FB00.txt)
+- [Project X Zone 2 - Brave New World (Original Game Sound Edition) ![JPN]](../blob/master/db/000400000014FC00.txt)
 
 </details>
 
 <details>
 <summary>Puzzle & Dragons Z + Puzzle & Dragons - Super Mario Bros. Edition</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000137800.txt" rel="nofollow">Puzzle & Dragons Z + Puzzle & Dragons - Super Mario Bros. Edition (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000137700.txt" rel="nofollow">Puzzle & Dragons Z + Puzzle & Dragons - Super Mario Bros. Edition (USA)</a><br>
+- [Puzzle & Dragons Z + Puzzle & Dragons - Super Mario Bros. Edition ![EUR]](../blob/master/db/0004000000137800.txt)
+- [Puzzle & Dragons Z + Puzzle & Dragons - Super Mario Bros. Edition ![USA]](../blob/master/db/0004000000137700.txt)
 
 </details>
 
@@ -2196,93 +2190,93 @@
 <details>
 <summary>Radiant Historia - Perfect Chronology</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CD900.txt" rel="nofollow">Radiant Historia - Perfect Chronology (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C8F00.txt" rel="nofollow">Radiant Historia - Perfect Chronology (USA)</a><br>
+- [Radiant Historia - Perfect Chronology ![EUR]](../blob/master/db/00040000001CD900.txt)
+- [Radiant Historia - Perfect Chronology ![USA]](../blob/master/db/00040000001C8F00.txt)
 
 </details>
 
 <details>
 <summary>Rage of the Gladiator</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000B7400.txt" rel="nofollow">Rage of the Gladiator (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000AAC00.txt" rel="nofollow">Rage of the Gladiator (USA)</a><br>
+- [Rage of the Gladiator ![EUR]](../blob/master/db/00040000000B7400.txt)
+- [Rage of the Gladiator ![USA]](../blob/master/db/00040000000AAC00.txt)
 
 </details>
 
 <details>
 <summary>Rayman Origins</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005A500.txt" rel="nofollow">Rayman Origins (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057600.txt" rel="nofollow">Rayman Origins (USA)</a><br>
+- [Rayman Origins ![EUR]](../blob/master/db/000400000005A500.txt)
+- [Rayman Origins ![USA]](../blob/master/db/0004000000057600.txt)
 
 </details>
 
 <details>
 <summary>Regular Show - Mordecai & Rigby in 8-Bit Land</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FD000.txt" rel="nofollow">Regular Show - Mordecai & Rigby in 8-Bit Land (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EBD00.txt" rel="nofollow">Regular Show - Mordecai & Rigby in 8-Bit Land (USA)</a><br>
+- [Regular Show - Mordecai & Rigby in 8-Bit Land ![EUR]](../blob/master/db/00040000000FD000.txt)
+- [Regular Show - Mordecai & Rigby in 8-Bit Land ![USA]](../blob/master/db/00040000000EBD00.txt)
 
 </details>
 
 <details>
 <summary>Resident Evil - Revelations</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005EE00.txt" rel="nofollow">Resident Evil - Revelations (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000060200.txt" rel="nofollow">Resident Evil - Revelations (USA)</a><br>
+- [Resident Evil - Revelations ![EUR]](../blob/master/db/000400000005EE00.txt)
+- [Resident Evil - Revelations ![USA]](../blob/master/db/0004000000060200.txt)
 
 </details>
 
 <details>
 <summary>Resident Evil - The Mercenaries 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000035900.txt" rel="nofollow">Resident Evil - The Mercenaries 3D (USA)</a><br>
+- [Resident Evil - The Mercenaries 3D ![USA]](../blob/master/db/0004000000035900.txt)
 
 </details>
 
 <details>
 <summary>Retro City Rampage DX</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010D200.txt" rel="nofollow">Retro City Rampage DX (USA)</a><br>
+- [Retro City Rampage DX ![USA]](../blob/master/db/000400000010D200.txt)
 
 </details>
 
 <details>
 <summary>Return to PoPoLoCrois - A Story of Seasons Fairytale</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000188F00.txt" rel="nofollow">Return to PoPoLoCrois - A Story of Seasons Fairytale (EUR)</a><br>
+- [Return to PoPoLoCrois - A Story of Seasons Fairytale ![EUR]](../blob/master/db/0004000000188F00.txt)
 
 </details>
 
 <details>
 <summary>Ridge Racer 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033B00.txt" rel="nofollow">Ridge Racer 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000032800.txt" rel="nofollow">Ridge Racer 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000035800.txt" rel="nofollow">Ridge Racer 3D (USA)</a><br>
+- [Ridge Racer 3D ![EUR]](../blob/master/db/0004000000033B00.txt)
+- [Ridge Racer 3D ![JPN]](../blob/master/db/0004000000032800.txt)
+- [Ridge Racer 3D ![USA]](../blob/master/db/0004000000035800.txt)
 
 </details>
 
 <details>
 <summary>Rodea the Sky Soldier</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000169500.txt" rel="nofollow">Rodea the Sky Soldier (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000168800.txt" rel="nofollow">Rodea the Sky Soldier (USA)</a><br>
+- [Rodea the Sky Soldier ![EUR]](../blob/master/db/0004000000169500.txt)
+- [Rodea the Sky Soldier ![USA]](../blob/master/db/0004000000168800.txt)
 
 </details>
 
 <details>
 <summary>Rune Factory 4</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000065800.txt" rel="nofollow">Rune Factory 4 (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D2800.txt" rel="nofollow">Rune Factory 4 (USA)</a><br>
+- [Rune Factory 4 ![JPN]](../blob/master/db/0004000000065800.txt)
+- [Rune Factory 4 ![USA]](../blob/master/db/00040000000D2800.txt)
 
 </details>
 
 <details>
 <summary>Rythm Heaven Megamix</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000018A400.txt" rel="nofollow">Rythm Heaven Megamix (USA)</a><br>
+- [Rythm Heaven Megamix ![USA]](../blob/master/db/000400000018A400.txt)
 
 </details>
 
@@ -2291,379 +2285,379 @@
 <details>
 <summary>Sakura Samurai - Art of the Sword</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007CD00.txt" rel="nofollow">Sakura Samurai - Art of the Sword (USA)</a><br>
+- [Sakura Samurai - Art of the Sword ![USA]](../blob/master/db/000400000007CD00.txt)
 
 </details>
 
 <details>
 <summary>Samurai Warriors - Chronicles</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000040200.txt" rel="nofollow">Samurai Warriors - Chronicles (EUR)</a><br>
+- [Samurai Warriors - Chronicles ![EUR]](../blob/master/db/0004000000040200.txt)
 
 </details>
 
 <details>
 <summary>Samurai Warriors - Chronicles 3</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014DF00.txt" rel="nofollow">Samurai Warriors - Chronicles 3 (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016F200.txt" rel="nofollow">Samurai Warriors - Chronicles 3 (USA)</a><br>
+- [Samurai Warriors - Chronicles 3 ![JPN]](../blob/master/db/000400000014DF00.txt)
+- [Samurai Warriors - Chronicles 3 ![USA]](../blob/master/db/000400000016F200.txt)
 
 </details>
 
 <details>
 <summary>Scooby Doo & Looney Tunes Cartoon Universe - Adventure</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012EE00.txt" rel="nofollow">Scooby Doo & Looney Tunes Cartoon Universe - Adventure (USA)</a><br>
+- [Scooby Doo & Looney Tunes Cartoon Universe - Adventure ![USA]](../blob/master/db/000400000012EE00.txt)
 
 </details>
 
 <details>
 <summary>SD Gundam G Generation 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000071A00.txt" rel="nofollow">SD Gundam G Generation 3D (JPN)</a><br>
+- [SD Gundam G Generation 3D ![JPN]](../blob/master/db/0004000000071A00.txt)
 
 </details>
 
 <details>
 <summary>Senran Kagura - Burst</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F4500.txt" rel="nofollow">Senran Kagura - Burst (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009F600.txt" rel="nofollow">Senran Kagura - Burst (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ED100.txt" rel="nofollow">Senran Kagura - Burst (USA)</a><br>
+- [Senran Kagura - Burst ![EUR]](../blob/master/db/00040000000F4500.txt)
+- [Senran Kagura - Burst ![JPN]](../blob/master/db/000400000009F600.txt)
+- [Senran Kagura - Burst ![USA]](../blob/master/db/00040000000ED100.txt)
 
 </details>
 
 <details>
 <summary>Senran Kagura 2 - Deep Crimson</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000165800.txt" rel="nofollow">Senran Kagura 2 - Deep Crimson (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FB100.txt" rel="nofollow">Senran Kagura 2 - Deep Crimson (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000165000.txt" rel="nofollow">Senran Kagura 2 - Deep Crimson (USA)</a><br>
+- [Senran Kagura 2 - Deep Crimson ![EUR]](../blob/master/db/0004000000165800.txt)
+- [Senran Kagura 2 - Deep Crimson ![JPN]](../blob/master/db/00040000000FB100.txt)
+- [Senran Kagura 2 - Deep Crimson ![USA]](../blob/master/db/0004000000165000.txt)
 
 </details>
 
 <details>
 <summary>Shantae and the Pirates Curse</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000010AF00.txt" rel="nofollow">Shantae and the Pirates Curse (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C2900.txt" rel="nofollow">Shantae and the Pirates Curse (USA)</a><br>
+- [Shantae and the Pirates Curse ![EUR]](../blob/master/db/000400000010AF00.txt)
+- [Shantae and the Pirates Curse ![USA]](../blob/master/db/00040000000C2900.txt)
 
 </details>
 
 <details>
 <summary>Shin Megami Tensei - Devil Summoner - Soul Hackers</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F5500.txt" rel="nofollow">Shin Megami Tensei - Devil Summoner - Soul Hackers (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C5600.txt" rel="nofollow">Shin Megami Tensei - Devil Summoner - Soul Hackers (USA)</a><br>
+- [Shin Megami Tensei - Devil Summoner - Soul Hackers ![EUR]](../blob/master/db/00040000000F5500.txt)
+- [Shin Megami Tensei - Devil Summoner - Soul Hackers ![USA]](../blob/master/db/00040000000C5600.txt)
 
 </details>
 
 <details>
 <summary>Shin Megami Tensei - Devil Survivor 2 Record Breaker</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016E600.txt" rel="nofollow">Shin Megami Tensei - Devil Survivor 2 Record Breaker (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000159500.txt" rel="nofollow">Shin Megami Tensei - Devil Survivor 2 Record Breaker (USA)</a><br>
+- [Shin Megami Tensei - Devil Survivor 2 Record Breaker ![EUR]](../blob/master/db/000400000016E600.txt)
+- [Shin Megami Tensei - Devil Survivor 2 Record Breaker ![USA]](../blob/master/db/0004000000159500.txt)
 
 </details>
 
 <details>
 <summary>Shin Megami Tensei - Devil Survivor Overclocked</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009C000.txt" rel="nofollow">Shin Megami Tensei - Devil Survivor Overclocked (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004D900.txt" rel="nofollow">Shin Megami Tensei - Devil Survivor Overclocked (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000038800.txt" rel="nofollow">Shin Megami Tensei - Devil Survivor Overclocked (USA)</a><br>
+- [Shin Megami Tensei - Devil Survivor Overclocked ![EUR]](../blob/master/db/000400000009C000.txt)
+- [Shin Megami Tensei - Devil Survivor Overclocked ![JPN]](../blob/master/db/000400000004D900.txt)
+- [Shin Megami Tensei - Devil Survivor Overclocked ![USA]](../blob/master/db/0004000000038800.txt)
 
 </details>
 
 <details>
 <summary>Shin Megami Tensei - Strange Journey Redux</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CD200.txt" rel="nofollow">Shin Megami Tensei - Strange Journey Redux (USA)</a><br>
+- [Shin Megami Tensei - Strange Journey Redux ![USA]](../blob/master/db/00040000001CD200.txt)
 
 </details>
 
 <details>
 <summary>Shin Megami Tensei IV - Apocalypse</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019A200.txt" rel="nofollow">Shin Megami Tensei IV - Apocalypse (USA)</a><br>
+- [Shin Megami Tensei IV - Apocalypse ![USA]](../blob/master/db/000400000019A200.txt)
 
 </details>
 
 <details>
 <summary>Shin Megami Tensei IV</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000E5C00.txt" rel="nofollow">Shin Megami Tensei IV (USA)</a><br>
+- [Shin Megami Tensei IV ![USA]](../blob/master/db/00040000000E5C00.txt)
 
 </details>
 
 <details>
 <summary>Shinobi</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005AA00.txt" rel="nofollow">Shinobi (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000065F00.txt" rel="nofollow">Shinobi (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000055B00.txt" rel="nofollow">Shinobi (USA)</a><br>
+- [Shinobi ![EUR]](../blob/master/db/000400000005AA00.txt)
+- [Shinobi ![JPN]](../blob/master/db/0004000000065F00.txt)
+- [Shinobi ![USA]](../blob/master/db/0004000000055B00.txt)
 
 </details>
 
 <details>
 <summary>Shovel Knight - Treasure Trove</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012CB00.txt" rel="nofollow">Shovel Knight - Treasure Trove (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000E0017C900.txt" rel="nofollow">Shovel Knight - Treasure Trove (Update 3.2) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000E0017E100.txt" rel="nofollow">Shovel Knight - Treasure Trove (Update 3.2) (USA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000119A00.txt" rel="nofollow">Shovel Knight - Treasure Trove (USA)</a><br>
+- [Shovel Knight - Treasure Trove ![EUR]](../blob/master/db/000400000012CB00.txt)
+- [Shovel Knight - Treasure Trove (Update 3.2) ![EUR]](../blob/master/db/0004000E0017C900.txt)
+- [Shovel Knight - Treasure Trove (Update 3.2) ![USA]](../blob/master/db/0004000E0017E100.txt)
+- [Shovel Knight - Treasure Trove ![USA]](../blob/master/db/0004000000119A00.txt)
 
 </details>
 
 <details>
 <summary>Skylanders - Giants</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000091D00.txt" rel="nofollow">Skylanders - Giants (USA)</a><br>
+- [Skylanders - Giants ![USA]](../blob/master/db/0004000000091D00.txt)
 
 </details>
 
 <details>
 <summary>Slime MoriMori Dragon Quest 3 - Taikaizoku to Shippo Dan</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005C300.txt" rel="nofollow">Slime MoriMori Dragon Quest 3 - Taikaizoku to Shippo Dan (JPN)</a><br>
+- [Slime MoriMori Dragon Quest 3 - Taikaizoku to Shippo Dan ![JPN]](../blob/master/db/000400000005C300.txt)
 
 </details>
 
 <details>
 <summary>Sonic Boom - Fire & Ice</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000161300.txt" rel="nofollow">Sonic Boom - Fire & Ice (USA)</a><br>
+- [Sonic Boom - Fire & Ice ![USA]](../blob/master/db/0004000000161300.txt)
 
 </details>
 
 <details>
 <summary>Sonic Boom - Shattered Crystal</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000127500.txt" rel="nofollow">Sonic Boom - Shattered Crystal (USA)</a><br>
+- [Sonic Boom - Shattered Crystal ![USA]](../blob/master/db/0004000000127500.txt)
 
 </details>
 
 <details>
 <summary>Sonic Generations</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000062200.txt" rel="nofollow">Sonic Generations (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004CA00.txt" rel="nofollow">Sonic Generations (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000062300.txt" rel="nofollow">Sonic Generations (USA)</a><br>
+- [Sonic Generations ![EUR]](../blob/master/db/0004000000062200.txt)
+- [Sonic Generations ![JPN]](../blob/master/db/000400000004CA00.txt)
+- [Sonic Generations ![USA]](../blob/master/db/0004000000062300.txt)
 
 </details>
 
 <details>
 <summary>Sonic Lost World</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CB400.txt" rel="nofollow">Sonic Lost World (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C5400.txt" rel="nofollow">Sonic Lost World (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C8C00.txt" rel="nofollow">Sonic Lost World (USA)</a><br>
+- [Sonic Lost World ![EUR]](../blob/master/db/00040000000CB400.txt)
+- [Sonic Lost World ![JPN]](../blob/master/db/00040000000C5400.txt)
+- [Sonic Lost World ![USA]](../blob/master/db/00040000000C8C00.txt)
 
 </details>
 
 <details>
 <summary>SpeedX 3D - Hyper Edition</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EA800.txt" rel="nofollow">SpeedX 3D - Hyper Edition (EUR)</a><br>
+- [SpeedX 3D - Hyper Edition ![EUR]](../blob/master/db/00040000000EA800.txt)
 
 </details>
 
 <details>
 <summary>Spy Hunter</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009D500.txt" rel="nofollow">Spy Hunter (EUR)</a><br>
+- [Spy Hunter ![EUR]](../blob/master/db/000400000009D500.txt)
 
 </details>
 
 <details>
 <summary>Star Fox 64 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000080A00.txt" rel="nofollow">Star Fox 64 3D (CHN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000049100.txt" rel="nofollow">Star Fox 64 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030400.txt" rel="nofollow">Star Fox 64 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005CD00.txt" rel="nofollow">Star Fox 64 3D (DEMO) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005CC00.txt" rel="nofollow">Star Fox 64 3D (DEMO) (USA)</a><br>
+- [Star Fox 64 3D ![CHN]](../blob/master/db/0004000000080A00.txt)
+- [Star Fox 64 3D ![EUR]](../blob/master/db/0004000000049100.txt)
+- [Star Fox 64 3D ![JPN]](../blob/master/db/0004000000030400.txt)
+- [Star Fox 64 3D (DEMO) ![EUR]](../blob/master/db/000400000005CD00.txt)
+- [Star Fox 64 3D (DEMO) ![USA]](../blob/master/db/000400000005CC00.txt)
 
 </details>
 
 <details>
 <summary>Steamworld Dig</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ED400.txt" rel="nofollow">Steamworld Dig (EUR)</a><br>
+- [Steamworld Dig ![EUR]](../blob/master/db/00040000000ED400.txt)
 
 </details>
 
 <details>
 <summary>Steel Diver - Sub Wars</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D7E00.txt" rel="nofollow">Steel Diver - Sub Wars (EUR)</a><br>
+- [Steel Diver - Sub Wars ![EUR]](../blob/master/db/00040000000D7E00.txt)
 
 </details>
 
 <details>
 <summary>Stella Glow</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017C700.txt" rel="nofollow">Stella Glow (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000173700.txt" rel="nofollow">Stella Glow (USA)</a><br>
+- [Stella Glow ![EUR]](../blob/master/db/000400000017C700.txt)
+- [Stella Glow ![USA]](../blob/master/db/0004000000173700.txt)
 
 </details>
 
 <details>
 <summary>Story of Seasons - Trio of Towns</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B5500.txt" rel="nofollow">Story of Seasons - Trio of Towns (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019F500.txt" rel="nofollow">Story of Seasons - Trio of Towns (USA)</a><br>
+- [Story of Seasons - Trio of Towns ![EUR]](../blob/master/db/00040000001B5500.txt)
+- [Story of Seasons - Trio of Towns ![USA]](../blob/master/db/000400000019F500.txt)
 
 </details>
 
 <details>
 <summary>Story of Seasons</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000015FC00.txt" rel="nofollow">Story of Seasons (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000142100.txt" rel="nofollow">Story of Seasons (USA)</a><br>
+- [Story of Seasons ![EUR]](../blob/master/db/000400000015FC00.txt)
+- [Story of Seasons ![USA]](../blob/master/db/0004000000142100.txt)
 
 </details>
 
 <details>
 <summary>Street Fighter II</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000006200.txt" rel="nofollow">Street Fighter II (VC Inject) (EUR)</a><br>
+- [Street Fighter II (VC Inject) ![EUR]](../blob/master/db/0004000000006200.txt)
 
 </details>
 
 <details>
 <summary>StreetPass Mii Plaza</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004001000022800.txt" rel="nofollow">StreetPass Mii Plaza (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004001000020800.txt" rel="nofollow">StreetPass Mii Plaza (JPN)</a><br>
+- [StreetPass Mii Plaza ![EUR]](../blob/master/db/0004001000022800.txt)
+- [StreetPass Mii Plaza ![JPN]](../blob/master/db/0004001000020800.txt)
 
 </details>
 
 <details>
 <summary>Style Savvy - Styling Star</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C2500.txt" rel="nofollow">Style Savvy - Styling Star (USA)</a><br>
+- [Style Savvy - Styling Star ![USA]](../blob/master/db/00040000001C2500.txt)
 
 </details>
 
 <details>
 <summary>Style Savvy - Trendsetters</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A9100.txt" rel="nofollow">Style Savvy - Trendsetters (USA)</a><br>
+- [Style Savvy - Trendsetters ![USA]](../blob/master/db/00040000000A9100.txt)
 
 </details>
 
 <details>
 <summary>Super Mario 3D Land</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000053F00.txt" rel="nofollow">Super Mario 3D Land (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054100.txt" rel="nofollow">Super Mario 3D Land (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000089E00.txt" rel="nofollow">Super Mario 3D Land (TWN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000054000.txt" rel="nofollow">Super Mario 3D Land (USA)</a><br>
+- [Super Mario 3D Land ![EUR]](../blob/master/db/0004000000053F00.txt)
+- [Super Mario 3D Land ![JPN]](../blob/master/db/0004000000054100.txt)
+- [Super Mario 3D Land ![TWN]](../blob/master/db/0004000000089E00.txt)
+- [Super Mario 3D Land ![USA]](../blob/master/db/0004000000054000.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Bros. - Lost Levels</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000094E00.txt" rel="nofollow">Super Mario Bros. - Lost Levels (NES VC) (USA)</a><br>
+- [Super Mario Bros. - Lost Levels (NES VC) ![USA]](../blob/master/db/0004000000094E00.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Bros.</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006E500.txt" rel="nofollow">Super Mario Bros. (NES VC) (USA)</a><br>
+- [Super Mario Bros. (NES VC) ![USA]](../blob/master/db/000400000006E500.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Bros. 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A6200.txt" rel="nofollow">Super Mario Bros. 2 (NES VC) (USA)</a><br>
+- [Super Mario Bros. 2 (NES VC) ![USA]](../blob/master/db/00040000000A6200.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Bros. 3</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006E900.txt" rel="nofollow">Super Mario Bros. 3 (NES VC) (EUR)</a><br>
+- [Super Mario Bros. 3 (NES VC) ![EUR]](../blob/master/db/000400000006E900.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Bros. Deluxe</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FFB00.txt" rel="nofollow">Super Mario Bros. Deluxe (GBC VC) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FF900.txt" rel="nofollow">Super Mario Bros. Deluxe (GBC VC) (JPN)</a><br>
+- [Super Mario Bros. Deluxe (GBC VC) ![EUR]](../blob/master/db/00040000000FFB00.txt)
+- [Super Mario Bros. Deluxe (GBC VC) ![JPN]](../blob/master/db/00040000000FF900.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Land</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000040800.txt" rel="nofollow">Super Mario Land (GB VC) (USA)</a><br>
+- [Super Mario Land (GB VC) ![USA]](../blob/master/db/0004000000040800.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Land 2 - 6 Golden Coins</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000041A00.txt" rel="nofollow">Super Mario Land 2 - 6 Golden Coins (GB VC) (USA)</a><br>
+- [Super Mario Land 2 - 6 Golden Coins (GB VC) ![USA]](../blob/master/db/0004000000041A00.txt)
 
 </details>
 
 <details>
 <summary>Super Mario Maker for Nintendo db</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A0500.txt" rel="nofollow">Super Mario Maker for Nintendo db (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A0400.txt" rel="nofollow">Super Mario Maker for Nintendo db (USA)</a><br>
+- [Super Mario Maker for Nintendo db ![EUR]](../blob/master/db/00040000001A0500.txt)
+- [Super Mario Maker for Nintendo db ![USA]](../blob/master/db/00040000001A0400.txt)
 
 </details>
 
 <details>
 <summary>Super Monkey Ball 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000037000.txt" rel="nofollow">Super Monkey Ball 3D (USA)</a><br>
+- [Super Monkey Ball 3D ![USA]](../blob/master/db/0004000000037000.txt)
 
 </details>
 
 <details>
 <summary>Super Pokemon Rumble</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000066D00.txt" rel="nofollow">Super Pokemon Rumble (EUR)</a><br>
+- [Super Pokemon Rumble ![EUR]](../blob/master/db/0004000000066D00.txt)
 
 </details>
 
 <details>
 <summary>Super Robot Taisen UX</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000078A00.txt" rel="nofollow">Super Robot Taisen UX (JPN)</a><br>
+- [Super Robot Taisen UX ![JPN]](../blob/master/db/0004000000078A00.txt)
 
 </details>
 
 <details>
 <summary>Super Smash Bros. for Nintendo db</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EE000.txt" rel="nofollow">Super Smash Bros. for Nintendo db (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EDF00.txt" rel="nofollow">Super Smash Bros. for Nintendo db (USA)</a><br>
+- [Super Smash Bros. for Nintendo db ![EUR]](../blob/master/db/00040000000EE000.txt)
+- [Super Smash Bros. for Nintendo db ![USA]](../blob/master/db/00040000000EDF00.txt)
 
 </details>
 
 <details>
 <summary>Super Street Fighter IV - 3D Edition</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033C00.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000030500.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000032D00.txt" rel="nofollow">Super Street Fighter IV - 3D Edition (USA)</a><br>
+- [Super Street Fighter IV - 3D Edition ![EUR]](../blob/master/db/0004000000033C00.txt)
+- [Super Street Fighter IV - 3D Edition ![JPN]](../blob/master/db/0004000000030500.txt)
+- [Super Street Fighter IV - 3D Edition ![USA]](../blob/master/db/0004000000032D00.txt)
 
 </details>
 
 <details>
 <summary>Swords & Darkness</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FB800.txt" rel="nofollow">Swords & Darkness (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000146200.txt" rel="nofollow">Swords & Darkness (USA)</a><br>
+- [Swords & Darkness ![JPN]](../blob/master/db/00040000000FB800.txt)
+- [Swords & Darkness ![USA]](../blob/master/db/0004000000146200.txt)
 
 </details>
 
@@ -2672,253 +2666,253 @@
 <details>
 <summary>Tales Of the Abyss</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000005D700.txt" rel="nofollow">Tales Of the Abyss (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004A700.txt" rel="nofollow">Tales Of the Abyss (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000061300.txt" rel="nofollow">Tales Of the Abyss (USA)</a><br>
+- [Tales Of the Abyss ![EUR]](../blob/master/db/000400000005D700.txt)
+- [Tales Of the Abyss ![JPN]](../blob/master/db/000400000004A700.txt)
+- [Tales Of the Abyss ![USA]](../blob/master/db/0004000000061300.txt)
 
 </details>
 
 <details>
 <summary>Teddy Together</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000179300.txt" rel="nofollow">Teddy Together (EUR)</a><br>
+- [Teddy Together ![EUR]](../blob/master/db/0004000000179300.txt)
 
 </details>
 
 <details>
 <summary>Teenage Mutant Ninja Turtles</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012E100.txt" rel="nofollow">Teenage Mutant Ninja Turtles (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D5B00.txt" rel="nofollow">Teenage Mutant Ninja Turtles (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012D400.txt" rel="nofollow">Teenage Mutant Ninja Turtles (USA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F7900.txt" rel="nofollow">Teenage Mutant Ninja Turtles (USA)</a><br>
+- [Teenage Mutant Ninja Turtles ![EUR]](../blob/master/db/000400000012E100.txt)
+- [Teenage Mutant Ninja Turtles ![EUR]](../blob/master/db/00040000000D5B00.txt)
+- [Teenage Mutant Ninja Turtles ![USA]](../blob/master/db/000400000012D400.txt)
+- [Teenage Mutant Ninja Turtles ![USA]](../blob/master/db/00040000000F7900.txt)
 
 </details>
 
 <details>
 <summary>Tekken 3D - Prime Edition</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007E900.txt" rel="nofollow">Tekken 3D - Prime Edition (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000080300.txt" rel="nofollow">Tekken 3D - Prime Edition (USA)</a><br>
+- [Tekken 3D - Prime Edition ![EUR]](../blob/master/db/000400000007E900.txt)
+- [Tekken 3D - Prime Edition ![USA]](../blob/master/db/0004000000080300.txt)
 
 </details>
 
 <details>
 <summary>Tenkai Knights - Brave Battle</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012AF00.txt" rel="nofollow">Tenkai Knights - Brave Battle (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000127D00.txt" rel="nofollow">Tenkai Knights - Brave Battle (USA)</a><br>
+- [Tenkai Knights - Brave Battle ![EUR]](../blob/master/db/000400000012AF00.txt)
+- [Tenkai Knights - Brave Battle ![USA]](../blob/master/db/0004000000127D00.txt)
 
 </details>
 
 <details>
 <summary>Terra Formars - Akaki Hoshi no Gekitou</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000140B00.txt" rel="nofollow">Terra Formars - Akaki Hoshi no Gekitou (JPN)</a><br>
+- [Terra Formars - Akaki Hoshi no Gekitou ![JPN]](../blob/master/db/0004000000140B00.txt)
 
 </details>
 
 <details>
 <summary>Terraria</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016A900.txt" rel="nofollow">Terraria (USA)</a><br>
+- [Terraria ![USA]](../blob/master/db/000400000016A900.txt)
 
 </details>
 
 <details>
 <summary>Tetris</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007E700.txt" rel="nofollow">Tetris (GB VC) (USA)</a><br>
+- [Tetris (GB VC) ![USA]](../blob/master/db/000400000007E700.txt)
 
 </details>
 
 <details>
 <summary>Tetris Ultimate</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132400.txt" rel="nofollow">Tetris Ultimate (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012EC00.txt" rel="nofollow">Tetris Ultimate (USA)</a><br>
+- [Tetris Ultimate ![EUR]](../blob/master/db/0004000000132400.txt)
+- [Tetris Ultimate ![USA]](../blob/master/db/000400000012EC00.txt)
 
 </details>
 
 <details>
 <summary>The Amazing Spider-Man 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000011C000.txt" rel="nofollow">The Amazing Spider-Man 2 (EUR)</a><br>
+- [The Amazing Spider-Man 2 ![EUR]](../blob/master/db/000400000011C000.txt)
 
 </details>
 
 <details>
 <summary>The Binding of Isaac - Rebirth</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000F700800.txt" rel="nofollow">The Binding of Isaac - Rebirth (USA)</a><br>
+- [The Binding of Isaac - Rebirth ![USA]](../blob/master/db/000400000F700800.txt)
 
 </details>
 
 <details>
 <summary>THE DENPA MEN - They Came By Wave</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000A3100.txt" rel="nofollow">THE DENPA MEN - They Came By Wave (USA)</a><br>
+- [THE DENPA MEN - They Came By Wave ![USA]](../blob/master/db/00040000000A3100.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch - Chronicle 2D ACT</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000148500.txt" rel="nofollow">The Legend of Dark Witch - Chronicle 2D ACT (EUR)</a><br>
+- [The Legend of Dark Witch - Chronicle 2D ACT ![EUR]](../blob/master/db/0004000000148500.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000014EE00.txt" rel="nofollow">The Legend of Dark Witch (USA)</a><br>
+- [The Legend of Dark Witch ![USA]](../blob/master/db/000400000014EE00.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000186600.txt" rel="nofollow">The Legend of Dark Witch 2 (USA)</a><br>
+- [The Legend of Dark Witch 2 ![USA]](../blob/master/db/0004000000186600.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Dark Witch 3 - Wisdom And Lunacy</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001CD600.txt" rel="nofollow">The Legend of Dark Witch 3 - Wisdom And Lunacy (USA)</a><br>
+- [The Legend of Dark Witch 3 - Wisdom And Lunacy ![USA]](../blob/master/db/00040000001CD600.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Legacy</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000017C800.txt" rel="nofollow">The Legend of Legacy (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000131C00.txt" rel="nofollow">The Legend of Legacy (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000016DB00.txt" rel="nofollow">The Legend of Legacy (USA)</a><br>
+- [The Legend of Legacy ![EUR]](../blob/master/db/000400000017C800.txt)
+- [The Legend of Legacy ![JPN]](../blob/master/db/0004000000131C00.txt)
+- [The Legend of Legacy ![USA]](../blob/master/db/000400000016DB00.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - A Link Between Worlds</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EC400.txt" rel="nofollow">The Legend of Zelda - A Link Between Worlds (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000EC300.txt" rel="nofollow">The Legend of Zelda - A Link Between Worlds (USA)</a><br>
+- [The Legend of Zelda - A Link Between Worlds ![EUR]](../blob/master/db/00040000000EC400.txt)
+- [The Legend of Zelda - A Link Between Worlds ![USA]](../blob/master/db/00040000000EC300.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Link's Awakening DX</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000042700.txt" rel="nofollow">The Legend of Zelda - Link's Awakening DX (GBC VC) (USA)</a><br>
+- [The Legend of Zelda - Link's Awakening DX (GBC VC) ![USA]](../blob/master/db/0004000000042700.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Majoras Mask 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000125600.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000D6E00.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000125500.txt" rel="nofollow">The Legend of Zelda - Majoras Mask 3D (USA)</a><br>
+- [The Legend of Zelda - Majoras Mask 3D ![EUR]](../blob/master/db/0004000000125600.txt)
+- [The Legend of Zelda - Majoras Mask 3D ![JPN]](../blob/master/db/00040000000D6E00.txt)
+- [The Legend of Zelda - Majoras Mask 3D ![USA]](../blob/master/db/0004000000125500.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Ocarina of Time 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008F900.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (CHN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033600.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033400.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008F800.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (KOR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000033500.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (USA)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057300.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (DEMO) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057400.txt" rel="nofollow">The Legend of Zelda - Ocarina of Time 3D (DEMO) (USA)</a><br>
+- [The Legend of Zelda - Ocarina of Time 3D ![CHN]](../blob/master/db/000400000008F900.txt)
+- [The Legend of Zelda - Ocarina of Time 3D ![EUR]](../blob/master/db/0004000000033600.txt)
+- [The Legend of Zelda - Ocarina of Time 3D ![JPN]](../blob/master/db/0004000000033400.txt)
+- [The Legend of Zelda - Ocarina of Time 3D ![KOR]](../blob/master/db/000400000008F800.txt)
+- [The Legend of Zelda - Ocarina of Time 3D ![USA]](../blob/master/db/0004000000033500.txt)
+- [The Legend of Zelda - Ocarina of Time 3D (DEMO) ![EUR]](../blob/master/db/0004000000057300.txt)
+- [The Legend of Zelda - Ocarina of Time 3D (DEMO) ![USA]](../blob/master/db/0004000000057400.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Oracle of Ages</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000058F00.txt" rel="nofollow">The Legend of Zelda - Oracle of Ages (GBC VC) (USA)</a><br>
+- [The Legend of Zelda - Oracle of Ages (GBC VC) ![USA]](../blob/master/db/0004000000058F00.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Oracle of Seasons</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000058C00.txt" rel="nofollow">The Legend of Zelda - Oracle of Seasons (GBC VC) (USA)</a><br>
+- [The Legend of Zelda - Oracle of Seasons (GBC VC) ![USA]](../blob/master/db/0004000000058C00.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda - Tri Force Heroes</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000177000.txt" rel="nofollow">The Legend of Zelda - Tri Force Heroes (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000176F00.txt" rel="nofollow">The Legend of Zelda - Tri Force Heroes (USA)</a><br>
+- [The Legend of Zelda - Tri Force Heroes ![EUR]](../blob/master/db/0004000000177000.txt)
+- [The Legend of Zelda - Tri Force Heroes ![USA]](../blob/master/db/0004000000176F00.txt)
 
 </details>
 
 <details>
 <summary>The Legend of Zelda</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F200.txt" rel="nofollow">The Legend of Zelda (NES VC) (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F100.txt" rel="nofollow">The Legend of Zelda (NES VC) (USA)</a><br>
+- [The Legend of Zelda (NES VC) ![EUR]](../blob/master/db/000400000006F200.txt)
+- [The Legend of Zelda (NES VC) ![USA]](../blob/master/db/000400000006F100.txt)
 
 </details>
 
 <details>
 <summary>The LEGO Movie Videogame</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000105A00.txt" rel="nofollow">The LEGO Movie Videogame (USA)</a><br>
+- [The LEGO Movie Videogame ![USA]](../blob/master/db/0004000000105A00.txt)
 
 </details>
 
 <details>
 <summary>The Oregon Trail</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004C500.txt" rel="nofollow">The Oregon Trail (USA)</a><br>
+- [The Oregon Trail ![USA]](../blob/master/db/000400000004C500.txt)
 
 </details>
 
 <details>
 <summary>Theatrhythm Dragon Quest</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000140000.txt" rel="nofollow">Theatrhythm Dragon Quest (JPN)</a><br>
+- [Theatrhythm Dragon Quest ![JPN]](../blob/master/db/0004000000140000.txt)
 
 </details>
 
 <details>
 <summary>Theatrhythm Final Fantasy - Curtain Call</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FCA00.txt" rel="nofollow">Theatrhythm Final Fantasy - Curtain Call (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000FD500.txt" rel="nofollow">Theatrhythm Final Fantasy - Curtain Call (USA)</a><br>
+- [Theatrhythm Final Fantasy - Curtain Call ![EUR]](../blob/master/db/00040000000FCA00.txt)
+- [Theatrhythm Final Fantasy - Curtain Call ![USA]](../blob/master/db/00040000000FD500.txt)
 
 </details>
 
 <details>
 <summary>Tomodachi Collection - New Life</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008C500.txt" rel="nofollow">Tomodachi Collection - New Life (JPN)</a><br>
+- [Tomodachi Collection - New Life ![JPN]](../blob/master/db/000400000008C500.txt)
 
 </details>
 
 <details>
 <summary>Tomodachi Life</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000008C400.txt" rel="nofollow">Tomodachi Life (EUR)</a><br>
+- [Tomodachi Life ![EUR]](../blob/master/db/000400000008C400.txt)
 
 </details>
 
 <details>
 <summary>Toriko - Gourmet Monsters!</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ACA00.txt" rel="nofollow">Toriko - Gourmet Monsters! (JPN)</a><br>
+- [Toriko - Gourmet Monsters! ![JPN]](../blob/master/db/00040000000ACA00.txt)
 
 </details>
 
 <details>
 <summary>Toy Stunt Bike</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012CC00.txt" rel="nofollow">Toy Stunt Bike (EUR)</a><br>
+- [Toy Stunt Bike ![EUR]](../blob/master/db/000400000012CC00.txt)
 
 </details>
 
@@ -2927,14 +2921,14 @@
 <details>
 <summary>Urban Trial Freestyle</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007F500.txt" rel="nofollow">Urban Trial Freestyle (EUR)</a><br>
+- [Urban Trial Freestyle ![EUR]](../blob/master/db/000400000007F500.txt)
 
 </details>
 
 <details>
 <summary>Urban Trial Freestyle 2</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001A4600.txt" rel="nofollow">Urban Trial Freestyle 2 (EUR)</a><br>
+- [Urban Trial Freestyle 2 ![EUR]](../blob/master/db/00040000001A4600.txt)
 
 </details>
 
@@ -2943,7 +2937,7 @@
 <details>
 <summary>Viking Invasion 2 - Tower Defense</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C7800.txt" rel="nofollow">Viking Invasion 2 - Tower Defense (EUR)</a><br>
+- [Viking Invasion 2 - Tower Defense ![EUR]](../blob/master/db/00040000000C7800.txt)
 
 </details>
 
@@ -2952,56 +2946,56 @@
 <details>
 <summary>Wario Land - Super Mario Land 3</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000057C00.txt" rel="nofollow">Wario Land - Super Mario Land 3 (GB VC) (USA)</a><br>
+- [Wario Land - Super Mario Land 3 (GB VC) ![USA]](../blob/master/db/0004000000057C00.txt)
 
 </details>
 
 <details>
 <summary>WarioWare Gold</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001D1C00.txt" rel="nofollow">WarioWare Gold (GLO)</a><br>
+- [WarioWare Gold ![GLO]](../blob/master/db/00040000001D1C00.txt)
 
 </details>
 
 <details>
 <summary>Wild Adventures - Ultimate Deer Hunt 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000C1500.txt" rel="nofollow">Wild Adventures - Ultimate Deer Hunt 3D (USA)</a><br>
+- [Wild Adventures - Ultimate Deer Hunt 3D ![USA]](../blob/master/db/00040000000C1500.txt)
 
 </details>
 
 <details>
 <summary>Wipeout - Create and Crash</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000ED200.txt" rel="nofollow">Wipeout - Create and Crash (USA)</a><br>
+- [Wipeout - Create and Crash ![USA]](../blob/master/db/00040000000ED200.txt)
 
 </details>
 
 <details>
 <summary>Wipeout 3</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000009F300.txt" rel="nofollow">Wipeout 3 (USA)</a><br>
+- [Wipeout 3 ![USA]](../blob/master/db/000400000009F300.txt)
 
 </details>
 
 <details>
 <summary>WRC - FIA World Rally Championship</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000149300.txt" rel="nofollow">WRC - FIA World Rally Championship (EUR)</a><br>
+- [WRC - FIA World Rally Championship ![EUR]](../blob/master/db/0004000000149300.txt)
 
 </details>
 
 <details>
 <summary>Wrecking Crew</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000006F700.txt" rel="nofollow">Wrecking Crew (NES VC) (USA)</a><br>
+- [Wrecking Crew (NES VC) ![USA]](../blob/master/db/000400000006F700.txt)
 
 </details>
 
 <details>
 <summary>WWE All Stars</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000056400.txt" rel="nofollow">WWE All Stars (EUR)</a><br>
+- [WWE All Stars ![EUR]](../blob/master/db/0004000000056400.txt)
 
 </details>
 
@@ -3010,7 +3004,7 @@
 <details>
 <summary>Xenoblade Chronicles 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000F700100.txt" rel="nofollow">Xenoblade Chronicles 3D (USA)</a><br>
+- [Xenoblade Chronicles 3D ![USA]](../blob/master/db/000400000F700100.txt)
 
 </details>
 
@@ -3019,84 +3013,84 @@
 <details>
 <summary>Yo-Kai Watch</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000167800.txt" rel="nofollow">Yo-Kai Watch (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000CF400.txt" rel="nofollow">Yo-Kai Watch (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000167700.txt" rel="nofollow">Yo-Kai Watch (USA)</a><br>
+- [Yo-Kai Watch ![EUR]](../blob/master/db/0004000000167800.txt)
+- [Yo-Kai Watch ![JPN]](../blob/master/db/00040000000CF400.txt)
+- [Yo-Kai Watch ![USA]](../blob/master/db/0004000000167700.txt)
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Bony Spirits</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019B000.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AB00.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019A900.txt" rel="nofollow">Yo-Kai Watch 2 - Bony Spirits (USA)</a><br>
+- [Yo-Kai Watch 2 - Bony Spirits ![EUR]](../blob/master/db/000400000019B000.txt)
+- [Yo-Kai Watch 2 - Bony Spirits ![EUR]](../blob/master/db/000400000019AB00.txt)
+- [Yo-Kai Watch 2 - Bony Spirits ![USA]](../blob/master/db/000400000019A900.txt)
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Fleshy Souls</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AC00.txt" rel="nofollow">Yo-Kai Watch 2 - Fleshy Souls (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000019AA00.txt" rel="nofollow">Yo-Kai Watch 2 - Fleshy Souls (USA)</a><br>
+- [Yo-Kai Watch 2 - Fleshy Souls ![EUR]](../blob/master/db/000400000019AC00.txt)
+- [Yo-Kai Watch 2 - Fleshy Souls ![USA]](../blob/master/db/000400000019AA00.txt)
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Ganso</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012F900.txt" rel="nofollow">Yo-Kai Watch 2 - Ganso (JPN)</a><br>
+- [Yo-Kai Watch 2 - Ganso ![JPN]](../blob/master/db/000400000012F900.txt)
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Honke</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000012F800.txt" rel="nofollow">Yo-Kai Watch 2 - Honke (JPN)</a><br>
+- [Yo-Kai Watch 2 - Honke ![JPN]](../blob/master/db/000400000012F800.txt)
 
 </details>
 
 <details>
 <summary>Yo-kai Watch 2 - Psychic Specters</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001B2700.txt" rel="nofollow">Yo-kai Watch 2 - Psychic Specters (USA)</a><br>
+- [Yo-kai Watch 2 - Psychic Specters ![USA]](../blob/master/db/00040000001B2700.txt)
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch 2 - Shin'uchi</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000155100.txt" rel="nofollow">Yo-Kai Watch 2 - Shin'uchi (JPN)</a><br>
+- [Yo-Kai Watch 2 - Shin'uchi ![JPN]](../blob/master/db/0004000000155100.txt)
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch Busters 2 - Magnum</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C9C00.txt" rel="nofollow">Yo-Kai Watch Busters 2 - Magnum (JPN)</a><br>
+- [Yo-Kai Watch Busters 2 - Magnum ![JPN]](../blob/master/db/00040000001C9C00.txt)
 
 </details>
 
 <details>
 <summary>Yo-Kai Watch Busters 2 - Sword</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000001C9400.txt" rel="nofollow">Yo-Kai Watch Busters 2 - Sword (JPN)</a><br>
+- [Yo-Kai Watch Busters 2 - Sword ![JPN]](../blob/master/db/00040000001C9400.txt)
 
 </details>
 
 <details>
 <summary>Yoshi's New Island</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000111C00.txt" rel="nofollow">Yoshi's New Island (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000083B00.txt" rel="nofollow">Yoshi's New Island (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000111B00.txt" rel="nofollow">Yoshi's New Island (USA)</a><br>
+- [Yoshi's New Island ![EUR]](../blob/master/db/0004000000111C00.txt)
+- [Yoshi's New Island ![JPN]](../blob/master/db/0004000000083B00.txt)
+- [Yoshi's New Island ![USA]](../blob/master/db/0004000000111B00.txt)
 
 </details>
 
 <details>
 <summary>Yu-Gi-Oh! Zexal - World Duel Carnival</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000132B00.txt" rel="nofollow">Yu-Gi-Oh! Zexal - World Duel Carnival (EUR)</a><br>
+- [Yu-Gi-Oh! Zexal - World Duel Carnival ![EUR]](../blob/master/db/0004000000132B00.txt)
 
 </details>
 
@@ -3105,29 +3099,45 @@
 <details>
 <summary>Zelda II - The Adventure of Link</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000070900.txt" rel="nofollow">Zelda II - The Adventure of Link (NES VC) (USA)</a><br>
+- [Zelda II - The Adventure of Link (NES VC) ![USA]](../blob/master/db/0004000000070900.txt)
 
 </details>
 
 <details>
 <summary>Zombie Panic in Wonderland DX</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/00040000000F5600.txt" rel="nofollow">Zombie Panic in Wonderland DX (USA)</a><br>
+- [Zombie Panic in Wonderland DX ![USA]](../blob/master/db/00040000000F5600.txt)
 
 </details>
 
 <details>
 <summary>Zombie Slayer Diox</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000007FF00" rel="nofollow">Zombie Slayer Diox (USA)</a><br>
+- [Zombie Slayer Diox ![USA]](../blob/master/db/000400000007FF00.txt)
 
 </details>
 
 <details>
 <summary>Zoo Resort 3D</summary>
 
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/000400000004B200.txt" rel="nofollow">Zoo Resort 3D (EUR)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000039500.txt" rel="nofollow">Zoo Resort 3D (JPN)</a><br>
-- <a href="https://github.com/FlagBrew/Sharkive/blob/master/db/0004000000044D00.txt" rel="nofollow">Zoo Resort 3D (USA)</a><br>
+- [Zoo Resort 3D ![EUR]](../blob/master/db/000400000004B200.txt)
+- [Zoo Resort 3D ![JPN]](../blob/master/db/0004000000039500.txt)
+- [Zoo Resort 3D ![USA]](../blob/master/db/0004000000044D00.txt)
 
 </details>
+
+
+<!-- Flags -->
+[CHN]: http://nswdb.com/images/CHN.jpg "CHN"
+[EUR]: http://nswdb.com/images/EUR.jpg "EUR"
+[FRA]: http://nswdb.com/images/FRA.jpg "FRA"
+[GER]: http://nswdb.com/images/GER.jpg "GER"
+[GLO]: http://nswdb.com/images/WLD.jpg "GLO"
+[ITA]: http://nswdb.com/images/ITA.jpg "ITA"
+[JPN]: http://nswdb.com/images/JPN.jpg "JPN"
+[KOR]: http://nswdb.com/images/KOR.jpg "KOR"
+[NLD]: http://nswdb.com/images/NLD.jpg "NLD"
+[SPA]: http://nswdb.com/images/SPA.jpg "SPA"
+[TWN]: http://nswdb.com/images/TWN.jpg "TWN"
+[UKV]: http://nswdb.com/images/UKV.jpg "UKV"
+[USA]: http://nswdb.com/images/USA.jpg "USA"
