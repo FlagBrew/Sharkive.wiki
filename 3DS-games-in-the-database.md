@@ -1844,14 +1844,6 @@
 </details>
 
 <details>
-<summary>Nintendo Badge Arcade</summary>
-
-- [Nintendo Badge Arcade ![EUR]](../blob/master/db/0004000000153600.txt)
-- [Nintendo Badge Arcade ![USA]](../blob/master/db/0004000000153500.txt)
-
-</details>
-
-<details>
 <summary>Nintendo Pocket Football Club</summary>
 
 - [Nintendo Pocket Football Club ![EUR]](../blob/master/db/0004000000106200.txt)
