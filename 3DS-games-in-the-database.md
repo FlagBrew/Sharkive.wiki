@@ -2665,6 +2665,13 @@
 </details>
 
 <details>
+<summary>Team Kirby Clash Deluxe</summary>
+
+- [Team Kirby Clash Deluxe ![USA]](../blob/master/db/00040000001AB800.txt)
+
+</details>
+
+<details>
 <summary>Teddy Together</summary>
 
 - [Teddy Together ![EUR]](../blob/master/db/0004000000179300.txt)
