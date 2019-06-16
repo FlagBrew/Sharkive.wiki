@@ -2050,7 +2050,8 @@
 <details>
 <summary>Pokémon Rumble World</summary>
 
-- [Pokémon Rumble World ![EUR]](../blob/master/db/0004000000185A00.txt)
+- [Pokémon Rumble World ![GLO]](../blob/master/db/0004000000185A00.txt)
+- [Pokémon Rumble World ![GLO]](../blob/master/db/0004000000164600.txt)
 
 </details>
 
