@@ -2601,10 +2601,10 @@
 </details>
 
 <details>
-<summary>Super Mario Maker for Nintendo db</summary>
+<summary>Super Mario Maker for Nintendo 3DS</summary>
 
-- [Super Mario Maker for Nintendo db ![EUR]](../blob/master/db/00040000001A0500.txt)
-- [Super Mario Maker for Nintendo db ![USA]](../blob/master/db/00040000001A0400.txt)
+- [Super Mario Maker for Nintendo 3DS ![EUR]](../blob/master/db/00040000001A0500.txt)
+- [Super Mario Maker for Nintendo 3DS ![USA]](../blob/master/db/00040000001A0400.txt)
 
 </details>
 
@@ -2630,10 +2630,10 @@
 </details>
 
 <details>
-<summary>Super Smash Bros. for Nintendo db</summary>
+<summary>Super Smash Bros. for Nintendo 3DS</summary>
 
-- [Super Smash Bros. for Nintendo db ![EUR]](../blob/master/db/00040000000EE000.txt)
-- [Super Smash Bros. for Nintendo db ![USA]](../blob/master/db/00040000000EDF00.txt)
+- [Super Smash Bros. for Nintendo 3DS ![EUR]](../blob/master/db/00040000000EE000.txt)
+- [Super Smash Bros. for Nintendo 3DS ![USA]](../blob/master/db/00040000000EDF00.txt)
 
 </details>
 
