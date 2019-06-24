@@ -2048,6 +2048,13 @@
 </details>
 
 <details>
+<summary>Pokémon Rumble Blast</summary>
+
+- [Pokémon Rumble Blast ![USA]](../blob/master/db/0004000000066C00.txt)
+
+</details>
+
+<details>
 <summary>Pokémon Rumble World</summary>
 
 - [Pokémon Rumble World ![GLO]](../blob/master/db/0004000000185A00.txt)
