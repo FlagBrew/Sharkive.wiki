@@ -2004,6 +2004,14 @@
 </details>
 
 <details>
+<summary>Pokémon Dream Radar</summary>
+
+- [Pokémon Dream Radar ![GLO]](../blob/master/3ds/00040000000AE100.txt)
+
+</details>
+
+
+<details>
 <summary>Pokémon Gold</summary>
 
 - [Pokémon Gold (GB Inject) ![EUR]](../blob/master/3ds/000400000B000300.txt)
