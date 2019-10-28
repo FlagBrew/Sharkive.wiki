@@ -2638,13 +2638,6 @@
 </details>
 
 <details>
-<summary>Super Pokemon Rumble</summary>
-
-- [Super Pokemon Rumble ![EUR]](../blob/master/3ds/0004000000066D00.txt)
-
-</details>
-
-<details>
 <summary>Super Robot Taisen UX</summary>
 
 - [Super Robot Taisen UX ![JPN]](../blob/master/3ds/0004000000078A00.txt)
