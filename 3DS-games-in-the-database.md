@@ -2289,9 +2289,9 @@
 </details>
 
 <details>
-<summary>Rythm Heaven Megamix</summary>
+<summary>Rhythm Heaven Megamix</summary>
 
-- [Rythm Heaven Megamix ![USA]](../blob/master/3ds/000400000018A400.txt)
+- [Rhythm Heaven Megamix ![USA]](../blob/master/3ds/000400000018A400.txt)
 
 </details>
 
