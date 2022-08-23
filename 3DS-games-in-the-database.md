@@ -2911,13 +2911,6 @@
 </details>
 
 <details>
-<summary>Tomodachi Life</summary>
-
-- [Tomodachi Life ![EUR]](../blob/master/3ds/000400000008C400.txt)
-
-</details>
-
-<details>
 <summary>Toriko - Gourmet Monsters!</summary>
 
 - [Toriko - Gourmet Monsters! ![JPN]](../blob/master/3ds/00040000000ACA00.txt)
