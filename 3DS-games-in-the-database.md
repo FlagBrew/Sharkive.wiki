@@ -145,13 +145,6 @@
 </details>
 
 <details>
-<summary>Animal Crossing - New Leaf</summary>
-
-- [Animal Crossing - New Leaf ![EUR]](../blob/master/3ds/0004000000086400.txt)
-
-</details>
-
-<details>
 <summary>Asphalt 3D</summary>
 
 - [Asphalt 3D ![USA]](../blob/master/3ds/0004000000034C00.txt)
@@ -1537,13 +1530,6 @@
 </details>
 
 <details>
-<summary>Medarot 8 - Kuwagata Ver.</summary>
-
-- [Medarot 8 - Kuwagata Ver. ![JPN]](../blob/master/3ds/0004000000113400.txt)
-
-</details>
-
-<details>
 <summary>Medarot Dual - Kabuto Ver.</summary>
 
 - [Medarot Dual - Kabuto Ver. ![JPN]](../blob/master/3ds/000400000009EF00.txt)
@@ -2066,7 +2052,6 @@
 <summary>Pokémon Rumble World</summary>
 
 - [Pokémon Rumble World ![GLO]](../blob/master/3ds/0004000000185A00.txt)
-- [Pokémon Rumble World ![GLO]](../blob/master/3ds/0004000000164600.txt)
 
 </details>
 
